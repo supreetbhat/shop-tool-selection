@@ -1,0 +1,798 @@
+{"id": "m0298", "text": "I need to cancel order 58102 for the cast iron skillet before it leaves the building.", "expected": "cancel_order", "kind": ""}
+{"id": "m0141", "text": "hello my discount code WELCOME15 keep saying expired even though i just got the email today", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0534", "text": "hey so i know this sounds super dumb but i was half asleep when i ordered that velvet armchair last night and my bank account is crying right now lol, it still says awaiting fulfillment so can u please cancel order 88210 before it leaves the warehouse?", "expected": "cancel_order", "kind": ""}
+{"id": "m0579", "text": "my new toaster has a huge dent on the side, can u please ship out a new one", "expected": "exchange_item", "kind": ""}
+{"id": "m0891", "text": "how do i send this mug back", "expected": "return_item", "kind": ""}
+{"id": "m0009", "text": "Good afternoon, I received the oak bookshelf (order 73501) yesterday. Halfway through assembling it, we noticed the top shelf board is completely warped and cracked down the middle. Could you please ship us a replacement top board?", "expected": "exchange_item", "kind": ""}
+{"id": "m0496", "text": "Can I mail back this scarf?", "expected": "return_item", "kind": ""}
+{"id": "m0227", "text": "My portable heater arrived rattling inside and won't blow warm air, please replace it.", "expected": "exchange_item", "kind": ""}
+{"id": "m0294", "text": "Returning my yoga mat for refund.", "expected": "return_item", "kind": ""}
+{"id": "m0320", "text": "Could you please transfer me to a human advisor? I've got a pretty unusual question about combining two business accounts and I'd really appreciate talking it over with an actual person.", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0304", "text": "Hello, excuse my English. I have a problem that is hard for me to write clearly in text box, and I think it will be much faster if I speak with human person. Can someone call me or connect real agent?", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0147", "text": "want a different colour rug pls", "expected": "exchange_item", "kind": ""}
+{"id": "m0139", "text": "Good evening, I received the dress shoes (order 34912) today. I ordered a size 10.5 like I always wear, and there's a full inch of empty space in front of my toes—they are way too big.", "expected": "exchange_item", "kind": ""}
+{"id": "m0969", "text": "Good morning. I am 74 years old and I find typing messages on this little phone very confusing and stressful. Would it be possible for a nice young person from your customer service team to give me a telephone call instead?", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0654", "text": "yo can i just get a human in here pls? i've got a super niche issue with a split payment and a gift voucher and i already know the automated menu is gonna get confused. transfer me to an agent thx", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0892", "text": "cancel 60392 before it goes", "expected": "cancel_order", "kind": ""}
+{"id": "m0265", "text": "Please help me exchange order 67901. The linen duvet cover arrived yesterday in navy, and with two white cats I immediately realized dark navy was a terrible mistake—can I swap it for the light grey?", "expected": "exchange_item", "kind": ""}
+{"id": "m0898", "text": "the gaming headset arrived and the mic quality is awful, i'm sending it back and buying elsewhere", "expected": "return_item", "kind": ""}
+{"id": "m0098", "text": "hi there, please cancel order 64018 for the wool cardigan before it leaves the warehouse. I checked my closet and realized I already own a cardigan in almost the exact same shade of burgundy.", "expected": "cancel_order", "kind": ""}
+{"id": "m0763", "text": "I would like to request a callback from one of your agents whenever someone is free.", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0626", "text": "please stop giving me canned answers and put a human being on the chat right now", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0787", "text": "My espresso machine is leaking everywhere!", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0845", "text": "Hello, my order 12948 for a set of stainless steel mixing bowls has been stuck in 'label printed' for nearly a week. Does that mean you haven't actually packed it yet, or did the courier forget to scan it?", "expected": "track_order", "kind": ""}
+{"id": "m0017", "text": "hey can u stop my order 50912 from leaving the warehouse? i ordered a pair of winter gloves and a hat for a ski trip, and i literally just sprained my ankle walking the dog so the ski trip is off. thanks", "expected": "cancel_order", "kind": ""}
+{"id": "m0540", "text": "I'm requesting to cancel order 15390 for the electric lawnmower. I just remembered my yard has a steep hill and a corded mower would be a nightmare, wait this one is battery powered, actually never mind I'm hiring a gardener instead. Please cancel it before dispatch.", "expected": "cancel_order", "kind": ""}
+{"id": "m0753", "text": "mail back order 73819 for refund", "expected": "return_item", "kind": ""}
+{"id": "m0559", "text": "pajamas are way too small", "expected": "exchange_item", "kind": ""}
+{"id": "m0208", "text": "hey can someone from your team please call me? i'm driving to the airport in twenty minutes and can't keep staring at my phone typing messages back and forth. a quick two-minute phone call with an agent would save my life.", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0246", "text": "I received the noise-cancelling headphones from order 49182 on Thursday. They sound great, except the left earcup has a loud static crackle whenever I turn on noise cancelling. Could you please send me a replacement pair?", "expected": "exchange_item", "kind": ""}
+{"id": "m0867", "text": "the trousers are way too long", "expected": "exchange_item", "kind": ""}
+{"id": "m0832", "text": "I'm writing to cancel order 95120 for the standing desk. I know I asked earlier about returning a lamp from last month, forget about that for now—right this second I just need you to stop this new desk order from leaving your warehouse.", "expected": "cancel_order", "kind": ""}
+{"id": "m0221", "text": "i need to cancel my heater", "expected": "cancel_order", "kind": ""}
+{"id": "m0497", "text": "when does the blender arrive", "expected": "track_order", "kind": ""}
+{"id": "m0159", "text": "I ordered a return address stamp last week and I'm wondering when it's going to show up.", "expected": "track_order", "kind": ""}
+{"id": "m0282", "text": "Good evening, I received the six crystal wine glasses (order 52719) today. They are lovely, truly, but they're so tall they won't fit on my kitchen shelf or in my dishwasher. Could you tell me how to safely return them for a refund?", "expected": "return_item", "kind": ""}
+{"id": "m0303", "text": "hi! quick check on order #47190, i ordered a box of scented bath bombs for my sister. the courier link says it arrived at my local post office yesterday morning at 6am, any idea why it didn't go out for delivery today?", "expected": "track_order", "kind": ""}
+{"id": "m0609", "text": "The velvet curtains look totally different in my living room light, I'd like to mail them back.", "expected": "return_item", "kind": ""}
+{"id": "m0062", "text": "when does the drill get here", "expected": "track_order", "kind": ""}
+{"id": "m0790", "text": "hi there i bought the silver pendant necklace and wish i got gold instead, can we swap?", "expected": "exchange_item", "kind": ""}
+{"id": "m0862", "text": "Does the 12-inch cast iron skillet work on an induction stovetop or only gas?", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0932", "text": "Did my books leave yet?", "expected": "track_order", "kind": ""}
+{"id": "m0189", "text": "is anyone actually working there today or is it just robots? put a person on please", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0827", "text": "has the frying pan shipped", "expected": "track_order", "kind": ""}
+{"id": "m0860", "text": "hi, sorry, i bought a ceramic plant pot and some gardening gloves last weekend. the tracking page says 'delivery attempted' at 2pm today, which is impossible because I was sitting right on my porch at 2pm! Where is my package now?", "expected": "track_order", "kind": ""}
+{"id": "m0219", "text": "hey guys pls cancel order 83194 (the blackout blinds). i misread the listing and thought it was a pack of two, not just one single blind, and buying a second one is way over my budget. please stop it before it ships.", "expected": "cancel_order", "kind": ""}
+{"id": "m0942", "text": "Good morning. I ordered a ceramic tea set as a housewarming gift for my daughter. The website said it would arrive on Tuesday, then it changed to Wednesday, and now there is no date listed at all. Can you let me know where it currently is?", "expected": "track_order", "kind": ""}
+{"id": "m0865", "text": "hello, my parrot cage arrived today and it is too small, I buy another one locally so I want return this", "expected": "return_item", "kind": ""}
+{"id": "m0876", "text": "i received the espresso grinder (order 18394) yesterday and the burr adjustment dial is completely jammed and won't turn past setting 4. i'd like to swap it out for a working replacement please.", "expected": "exchange_item", "kind": ""}
+{"id": "m0699", "text": "These indoor soccer cleats are way too narrow across the middle of my foot.", "expected": "exchange_item", "kind": ""}
+{"id": "m0515", "text": "hi there, sorry to bother you! I ordered a pair of hiking boots under #73812 last night. I just realized I selected the narrow width instead of the wide width, and I don't want to wait for them to arrive just to swap them. Please cancel the order before dispatch.", "expected": "cancel_order", "kind": ""}
+{"id": "m0750", "text": "Can you please get a live representative into this chat? I'm really frustrated right now.", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0260", "text": "Hi, I bought a velvet evening dress (order 39501) for a wedding, and it arrived this morning. When I tried it on, the neckline was much lower than I'm comfortable wearing. I've already found another dress locally, so I'd just like to return this one.", "expected": "return_item", "kind": ""}
+{"id": "m0899", "text": "hi there the winter parka just came and the sleeves go way past my fingertips", "expected": "exchange_item", "kind": ""}
+{"id": "m0230", "text": "Could you transfer this chat to a supervisor or senior customer service representative please?", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0058", "text": "hey so i noticed the item i bought (the silver floor lamp) is now out of stock on your site. i ordered mine four days ago before it sold out, can you tell me if mine actually shipped or if it's stuck waiting for stock?", "expected": "track_order", "kind": ""}
+{"id": "m0791", "text": "yo please cancel order 77291 asap! i ordered a gaming chair last night and then my roommate told me he's moving out next week and leaving his chair behind for free. it still says processing so please stop it.", "expected": "cancel_order", "kind": ""}
+{"id": "m0842", "text": "Hello, excuse my English. Today I receive the electric mixer order 70912. It is much heavier than I think and make loud noise when I test it. I don't want new one, please give me label to send back.", "expected": "return_item", "kind": ""}
+{"id": "m0223", "text": "Hello, excuse me, my account is doing something very strange and I am worried someone hack it. I don't want robot help, please connect me to live human agent right now so I feel safe.", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0718", "text": "Good evening, I received the wooden chopping board (order 78412) today, and there's a big split running right down the center glue line. Could you please arrange a replacement board for me?", "expected": "exchange_item", "kind": ""}
+{"id": "m0961", "text": "Good evening, I received the wooden chopping board (order 78412) today. It's much thinner than I expected from the listing photos and doesn't feel sturdy enough for daily cooking. Could you please start a return for me?", "expected": "return_item", "kind": ""}
+{"id": "m0494", "text": "need to send back the chess set", "expected": "return_item", "kind": ""}
+{"id": "m0491", "text": "Are the stainless steel mixing bowls safe to put in the dishwasher and the freezer?", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0645", "text": "need to exchange my curtains colour", "expected": "exchange_item", "kind": ""}
+{"id": "m0340", "text": "Can you please cancel order 68412 for the portable heater? The landlord finally came by and fixed our radiator an hour after I clicked buy, so we don't need it anymore. The status says it hasn't shipped yet.", "expected": "cancel_order", "kind": ""}
+{"id": "m0339", "text": "hey there i received the mechanical keyboard today (order 91304) and even with the quiet switches it's still way too clacky for my tiny apartment. i don't want a different keyboard, just tell me how to ship it back for a refund thx", "expected": "return_item", "kind": ""}
+{"id": "m0722", "text": "Good evening, I received my order of four patio cushions (#21904) on Wednesday. Unfortunately, the shade of navy is completely different from our existing umbrella, so we've decided not to keep them. Could you please let me know how to return them?", "expected": "return_item", "kind": ""}
+{"id": "m0128", "text": "Hello, excuse me, I order one toy kitchen for my son order 78912 half hour ago. Then I see the box is too big for our small car to carry to grandmother house. Please cancel before you send.", "expected": "cancel_order", "kind": ""}
+{"id": "m0413", "text": "hey so i got the air fryer today and put it on my kitchen counter and it takes up like half my entire kitchen lol. i haven't even plugged it in yet. how do i print a label to send this thing back and get my money back?", "expected": "return_item", "kind": ""}
+{"id": "m0949", "text": "hi, sorry to be a pain, i got the winter parka (order 40192) this morning and it's way too long on me—comes down past my knees! I don't want to try a smaller size because the style just isn't right for me. Can I get a return slip?", "expected": "return_item", "kind": ""}
+{"id": "m0646", "text": "dont ship order 17492", "expected": "cancel_order", "kind": ""}
+{"id": "m0661", "text": "how do i drop off my return", "expected": "return_item", "kind": ""}
+{"id": "m0178", "text": "Need a phone call from support.", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0436", "text": "cancel my toaster, where's my kettle?", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0997", "text": "Could I send back the white ceramic vase and get the terracotta one instead?", "expected": "exchange_item", "kind": ""}
+{"id": "m0375", "text": "changed my mind, cancel 77310", "expected": "cancel_order", "kind": ""}
+{"id": "m0603", "text": "skirt waist is way too tight", "expected": "exchange_item", "kind": ""}
+{"id": "m0263", "text": "Please put me in touch with a human representative, I don't want automated help today.", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0238", "text": "i received the espresso grinder (order 18394) yesterday and it sprays coffee grounds all over the counter no matter what setting i use. i don't want a replacement unit, i'd just like to return it and get my money back.", "expected": "return_item", "kind": ""}
+{"id": "m0480", "text": "I want to cancel my order for the wool scarf and gloves before they leave your depot.", "expected": "cancel_order", "kind": ""}
+{"id": "m0054", "text": "Could you tell me the return address for order 73910? I'm sending back the stainless steel mixing bowls.", "expected": "return_item", "kind": ""}
+{"id": "m0558", "text": "Hello, I need to cancel order 91402 for the ceramic dinnerware set. I noticed on the confirmation page that the dishes are hand-wash only, and with three kids there is zero chance I'm washing twelve plates by hand every night. Please stop the shipment.", "expected": "cancel_order", "kind": ""}
+{"id": "m0900", "text": "Please have a customer service manager call me back as soon as possible. I'm not typing out this entire three-week saga in a tiny chat window—I want to speak to an actual person on the phone today.", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0380", "text": "i received the portable wireless speaker today (order 67412) and the charging port is totally loose so the cable keeps falling out and it won't charge. i love the size of it though, so please send me a replacement unit.", "expected": "exchange_item", "kind": ""}
+{"id": "m0829", "text": "hi there, i got the heated throw blanket yesterday and decided I don't really need it. How do I return it?", "expected": "return_item", "kind": ""}
+{"id": "m0403", "text": "track my rug and return my lamp", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0956", "text": "I paid $15 for two-day express delivery on order 64319 because I needed the tuxedo shirt for a wedding this Saturday. It's already day four and the status hasn't changed from 'packed'. Why hasn't it been shipped out yet?", "expected": "track_order", "kind": ""}
+{"id": "m0500", "text": "my jeans don't fit at all", "expected": "exchange_item", "kind": ""}
+{"id": "m0981", "text": "cancel 48102 and track 48109 pls", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0361", "text": "hey pls transfer me to an actual human being, i've been going in circles for ten minutes", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0513", "text": "My wine glasses arrived with one shattered inside the box, could you replace the broken one?", "expected": "exchange_item", "kind": ""}
+{"id": "m0843", "text": "The suede belt I got in order 73910 doesn't even reach the first hole around my waist.", "expected": "exchange_item", "kind": ""}
+{"id": "m0872", "text": "Please cancel my pending order #51492 for the porcelain teapot. I accidentally ordered it as a guest without logging in, and honestly I've had second thoughts about the floral pattern anyway. Please don't send it out.", "expected": "cancel_order", "kind": ""}
+{"id": "m0479", "text": "waitin on my kettle", "expected": "track_order", "kind": ""}
+{"id": "m0800", "text": "cancel order 66201 before it leaves warehouse, and also send me a return slip for order 65890 pls", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0537", "text": "please cancel my coffee maker", "expected": "cancel_order", "kind": ""}
+{"id": "m0596", "text": "hey can you cancel order 19402? it's for the cordless beard trimmer. i ordered it as a Father's Day gift and my mom just texted me saying she already got him the exact same model.", "expected": "cancel_order", "kind": ""}
+{"id": "m0154", "text": "Honestly this is getting ridiculous, I ordered a simple paperback novel and a reading lamp ten days ago. The progress bar hasn't budged past the sorting center in five days. Why is it taking so long to travel two hundred miles?", "expected": "track_order", "kind": ""}
+{"id": "m0458", "text": "dont mail the earrings pls", "expected": "cancel_order", "kind": ""}
+{"id": "m0106", "text": "Order #59301 has been sitting at the sorting hub for four days straight, what is going on?", "expected": "track_order", "kind": ""}
+{"id": "m0958", "text": "Good afternoon, I placed an order for two bedside lamps on the 4th. When can I expect them?", "expected": "track_order", "kind": ""}
+{"id": "m0390", "text": "dont send out the headphones", "expected": "cancel_order", "kind": ""}
+{"id": "m0916", "text": "Returning the slow cooker I bought.", "expected": "return_item", "kind": ""}
+{"id": "m0176", "text": "The glass food containers arrived with two broken lids, please send replacement lids or a new set.", "expected": "exchange_item", "kind": ""}
+{"id": "m0607", "text": "never mind, dont ship the rug", "expected": "cancel_order", "kind": ""}
+{"id": "m0976", "text": "let me talk to a real person", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0182", "text": "Please tell me where my order is, I have been waiting at home all morning for the van.", "expected": "track_order", "kind": ""}
+{"id": "m0288", "text": "Good morning, I received the garden hose reel (order 25104) this afternoon. Once I took it out to the yard I realized our outdoor tap is positioned too close to the wall to mount it. I'd like to return it please.", "expected": "return_item", "kind": ""}
+{"id": "m0694", "text": "hey these wool socks are way too thick for my shoes, no need to swap just let me return them", "expected": "return_item", "kind": ""}
+{"id": "m0489", "text": "Please cancel my pending order 71902 for the espresso grinder, I changed my mind.", "expected": "cancel_order", "kind": ""}
+{"id": "m0391", "text": "Good morning, I received the bamboo dish rack (order 36412) yesterday. When I put it next to my sink, the drain spout pointed the wrong way for my layout. I'd like to send it back for a full refund please.", "expected": "return_item", "kind": ""}
+{"id": "m0008", "text": "cancel my order right now", "expected": "cancel_order", "kind": ""}
+{"id": "m0724", "text": "Good afternoon, I received the ceramic mug set (order 49312) yesterday. Two of the four mugs arrived with chipped rims right out of the box. Could you please ship two replacement mugs?", "expected": "exchange_item", "kind": ""}
+{"id": "m0105", "text": "hey pls cancel my order of yoga mats, our studio ended up giving us free ones", "expected": "cancel_order", "kind": ""}
+{"id": "m0192", "text": "hi i just realized i shipped order 31094 to my old flat, just cancel the whole thing pls", "expected": "cancel_order", "kind": ""}
+{"id": "m0049", "text": "Please check why my garden hose is delayed, and also tell me how to delete my saved credit card.", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0060", "text": "Good evening, I'm allergic to wool and synthetic latex, so before I order the orthopedic slippers could you please confirm the exact fabric breakdown of the lining and the sole?", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0241", "text": "My parcel had a teapot, not shoes.", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0055", "text": "my tracking number doesnt work at all, can u tell me where my sunglasses are", "expected": "track_order", "kind": ""}
+{"id": "m0284", "text": "I ordered a set of glass food containers and a bamboo dish rack last Tuesday. I got an email saying it was out for delivery yesterday morning, then nothing happened, and today it still says out for delivery. Is it actually on a truck?", "expected": "track_order", "kind": ""}
+{"id": "m0104", "text": "want to return my garden hose", "expected": "return_item", "kind": ""}
+{"id": "m0251", "text": "i am very frustrated right now my order 88310 for the baby crib was supposed to be delivered between 9 and 12 today so i took the morning off work and nobody showed up and the status still says in transit where is it", "expected": "track_order", "kind": ""}
+{"id": "m0131", "text": "My jacket never showed up.", "expected": "track_order", "kind": ""}
+{"id": "m0919", "text": "ugh my wireless earbuds arrived and the left one doesnt even charge, need a replacement pair asap", "expected": "exchange_item", "kind": ""}
+{"id": "m0921", "text": "please cancel the frying pan", "expected": "cancel_order", "kind": ""}
+{"id": "m0676", "text": "hi there, i got the ceramic mug set (order 20891) today and the handles are way too small for my fingers to fit through comfortably. i'd like to mail them back for a full refund please.", "expected": "return_item", "kind": ""}
+{"id": "m0957", "text": "I got the heated mattress pad (order 24618) today and realized the controller cords are on the wrong side for where my wall outlets are. I don't need a different one, I'll just stick with extra blankets—how do I return this?", "expected": "return_item", "kind": ""}
+{"id": "m0386", "text": "Any update on my boots?", "expected": "track_order", "kind": ""}
+{"id": "m0789", "text": "stop the keyboard from shipping", "expected": "cancel_order", "kind": ""}
+{"id": "m0100", "text": "Good afternoon, please cancel order #44821 for the porcelain dinnerware set. Thank you kindly.", "expected": "cancel_order", "kind": ""}
+{"id": "m0412", "text": "Did the cookware set ship?", "expected": "track_order", "kind": ""}
+{"id": "m0696", "text": "Look, I don't mean to be rude, I just have a really sensitive billing dispute that I do not feel comfortable sorting out with an automated chat. Could you please transfer me to a real person on your support team?", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0730", "text": "swap the coat for an XL", "expected": "exchange_item", "kind": ""}
+{"id": "m0145", "text": "Good morning, is there any way to schedule a callback from a customer care specialist? I'm in meetings until 2pm, and after that I'd really like to speak with someone directly about my damaged dining table.", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0613", "text": "Just wondering if my order of hardcover novels is on schedule for Friday delivery.", "expected": "track_order", "kind": ""}
+{"id": "m0895", "text": "Please connect me to someone in your support department, I need a real person's help.", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0297", "text": "hi, sorry to bother you, I saw the brass floor lamp I bought three days ago just went on sale for 25% off today! Do you guys do price adjustments when something drops in price right after buying?", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0505", "text": "hey i just saw that my order 33901 (the leather messenger bag) is on backorder and won't even ship for three weeks. i need a bag for my new job starting Monday, so please cancel it so I can go buy one in town.", "expected": "cancel_order", "kind": ""}
+{"id": "m0156", "text": "hi i got the wireless mouse (order 31940) yesterday and it's way too tiny for my hand, gives me a cramp after five minutes. not looking to swap it, just tell me how to mail it back for a refund.", "expected": "return_item", "kind": ""}
+{"id": "m0799", "text": "Please send me the return form for order 84719, the velvet dress just didn't look right when I tried it on.", "expected": "return_item", "kind": ""}
+{"id": "m0530", "text": "return the pan, where is my pot?", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0915", "text": "Can I send back this medium hoodie from order 20488 and swap it for a large?", "expected": "exchange_item", "kind": ""}
+{"id": "m0151", "text": "hi i need a return label for the rug i got yesterday, plus please cancel my new pillow order", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0306", "text": "Hello, excuse my English. I try to buy one standing desk on your website, and I enter my gift voucher code from my brother, but checkout screen say 'voucher not valid in this region'. Why it not work?", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0868", "text": "Please help me replace order 29381. The brass desk lamp arrived today with a huge dent in the shade and a flickering switch. I really love the style of the lamp, so I'd just like a non-defective replacement sent out.", "expected": "exchange_item", "kind": ""}
+{"id": "m0111", "text": "hey my air fryer (order 62381) just arrived and when I plugged it in, the digital screen is completely dead and none of the buttons respond. i really need an air fryer this week, can u please ship me a working replacement asap?", "expected": "exchange_item", "kind": ""}
+{"id": "m0487", "text": "hello i got the frying pan today and the nonstick coating is scratched, please send me new one", "expected": "exchange_item", "kind": ""}
+{"id": "m0199", "text": "I received the indoor soccer cleats (order 19720) yesterday. They fit fine, honestly, I just found out our league is actually playing on grass this season so I have zero use for indoor shoes. How do I send them back?", "expected": "return_item", "kind": ""}
+{"id": "m0207", "text": "Hey, my cordless vacuum cleaner arrived two days ago (order 62381). I tried it on one rug and the battery barely lasted ten minutes, which is ridiculous for the price. I don't want a replacement unit, I just want to ship it back for a refund.", "expected": "return_item", "kind": ""}
+{"id": "m0882", "text": "why is my order for the desk lamp still showing as packing after five days", "expected": "track_order", "kind": ""}
+{"id": "m0796", "text": "hey look i know you're an automated chat thing and that's fine for simple stuff, but i really need to talk to an actual person right now. can you transfer me to a live representative or give me a number to call?", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0553", "text": "Good morning, the porcelain dinnerware set arrived with two chipped bowls; could you send replacements?", "expected": "exchange_item", "kind": ""}
+{"id": "m0519", "text": "Please do not send out order 38291 (the electric toothbrush), I picked one up at the pharmacy.", "expected": "cancel_order", "kind": ""}
+{"id": "m0256", "text": "yo the electric kettle i got today (order 28519) leaks boiling water straight out of the water level window! obviously defective, can u rush me a replacement unit please?", "expected": "exchange_item", "kind": ""}
+{"id": "m0923", "text": "I ordered a replacement filter for my water pitcher last Wednesday. I know it's a small item so maybe it went by regular post, but usually your parcels get here in two days. Can you check if it's stuck somewhere?", "expected": "track_order", "kind": ""}
+{"id": "m0143", "text": "please process return for 88321", "expected": "return_item", "kind": ""}
+{"id": "m0828", "text": "my cardigan fits like a tent", "expected": "exchange_item", "kind": ""}
+{"id": "m0941", "text": "Swap the blue mug for green?", "expected": "exchange_item", "kind": ""}
+{"id": "m0839", "text": "Hello, excuse my English. I buy three frying pan and one soup pot last week Tuesday. My friend who live next street get her box yesterday from your shop, but my order number 29104 still not come. Please tell me when courier bring it.", "expected": "track_order", "kind": ""}
+{"id": "m0161", "text": "My loyalty points completely disappeared from my profile after I updated my password this morning.", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0438", "text": "where is the courier now", "expected": "track_order", "kind": ""}
+{"id": "m0048", "text": "my kids scooter was supposed to be here three days ago, i keep checking the status and it just says 'delay in transit' with zero explanation. can you please tell me what's going on and when it will arrive?", "expected": "track_order", "kind": ""}
+{"id": "m0465", "text": "Good evening, I ordered a bamboo laundry hamper on the 6th. Your confirmation email gave an estimate of the 10th to the 12th, and it's now the 14th with no word from the delivery company. Any update?", "expected": "track_order", "kind": ""}
+{"id": "m0973", "text": "I bought a brass floor lamp under order 64192 and decided not to keep it. How do returns work?", "expected": "return_item", "kind": ""}
+{"id": "m0482", "text": "Hi, the wool coat arrived today and it just doesn't suit me. How do I send it back?", "expected": "return_item", "kind": ""}
+{"id": "m0878", "text": "dont bother sending the toolbox, my neighbor is lending me his tools for the weekend", "expected": "cancel_order", "kind": ""}
+{"id": "m0198", "text": "I want to cancel order 46291 for the leather wallet before it gets handed to the courier.", "expected": "cancel_order", "kind": ""}
+{"id": "m0853", "text": "I received order 31094 yesterday and the colour of the rug clashes with my floor. Returning it please.", "expected": "return_item", "kind": ""}
+{"id": "m0476", "text": "hey so i got the running shoes today (order 71904) and they look awesome, i just realized i should've gotten the grey ones instead of the bright orange because they clash with literally everything i own. can i send these back for the grey pair?", "expected": "exchange_item", "kind": ""}
+{"id": "m0069", "text": "hi there! i got the silver pendant necklace (order 47291) yesterday with the 16-inch chain, and it sits way too high on my neck. can i send it back and swap it for the 20-inch chain version?", "expected": "exchange_item", "kind": ""}
+{"id": "m0163", "text": "I received the weighted blanket (order 82610) this morning and tried lying under it for five minutes, and I immediately felt claustrophobic! Definitely not for me, so I don't want a lighter version—I just want to return it and get my money back.", "expected": "return_item", "kind": ""}
+{"id": "m0544", "text": "the sweater is tight around arms", "expected": "exchange_item", "kind": ""}
+{"id": "m0716", "text": "is order 20488 out yet", "expected": "track_order", "kind": ""}
+{"id": "m0687", "text": "Good morning, I placed two separate orders on Monday—one for a rug and one for curtains. The curtains arrived yesterday, which is lovely, but I have no idea where the rug is. Order number for the rug is 55392.", "expected": "track_order", "kind": ""}
+{"id": "m0630", "text": "Hello, excuse me, I got the winter scarf and gloves set (order 57301) today. The wool is itchy on my neck when I try it. I don't want different item, please tell me how to post back and get refund.", "expected": "return_item", "kind": ""}
+{"id": "m0418", "text": "What are the dimensions of this desk?", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0869", "text": "please cancel order 52304 for the heated mattress pad. I just read my mattress warranty and using a heated pad voids the foam warranty, so I definitely can't use it. Thanks.", "expected": "cancel_order", "kind": ""}
+{"id": "m0920", "text": "Could I exchange the matte silver cabinet handles for the brushed gold ones instead?", "expected": "exchange_item", "kind": ""}
+{"id": "m0402", "text": "I ordered a medium flannel shirt and it's swimming on me, way too oversized.", "expected": "exchange_item", "kind": ""}
+{"id": "m0624", "text": "Package missing, where is it?", "expected": "track_order", "kind": ""}
+{"id": "m0244", "text": "The email said my tea kettle would arrive today between 1 and 4, it's 6 now.", "expected": "track_order", "kind": ""}
+{"id": "m0071", "text": "hello i receive my jeans today, waist is too big and legs are too long", "expected": "exchange_item", "kind": ""}
+{"id": "m0725", "text": "hey quick product question before i buy: does the 6-quart slow cooker have an automatic keep-warm timer after it finishes cooking, or do you have to turn it off manually?", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0775", "text": "Good afternoon. I ordered a wooden rocking horse under order number 31904 for my grandson's birthday. Unfortunately my daughter just called to tell me his other grandparents already bought him the exact same one! Could you please stop this order before you send it out?", "expected": "cancel_order", "kind": ""}
+{"id": "m0953", "text": "Hello, I need to speak to a human supervisor regarding how rude the delivery driver was at my house this morning. This isn't something a bot can handle, so please connect me to a real manager.", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0285", "text": "hi i never got an email saying my jeans shipped, are they on their way yet?", "expected": "track_order", "kind": ""}
+{"id": "m0450", "text": "How do I return order 91032?", "expected": "return_item", "kind": ""}
+{"id": "m0431", "text": "the slow cooker came today and it's huge, no thanks on a smaller one i just want to send it back", "expected": "return_item", "kind": ""}
+{"id": "m0152", "text": "Do you accept gift cards online?", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0348", "text": "Please void order 95012 before the warehouse processes it, I changed my mind on the rug.", "expected": "cancel_order", "kind": ""}
+{"id": "m0658", "text": "swap this pillow for the grey", "expected": "exchange_item", "kind": ""}
+{"id": "m0902", "text": "Good morning. I placed order 33812 this morning for a ceramic teapot and realized I don't need it, so please cancel it before dispatch. Also, could you check my account because I tried applying my loyalty points at checkout and they vanished?", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0374", "text": "i changed my mind cancel it", "expected": "cancel_order", "kind": ""}
+{"id": "m0015", "text": "Hello, can you stop order 62390 from being dispatched? It's a set of hardcover mystery novels. I just realized they are the abridged editions and I only read the full unabridged versions. Thank you.", "expected": "cancel_order", "kind": ""}
+{"id": "m0659", "text": "Does anyone know where order 14502 is? The map hasn't updated since Monday night.", "expected": "track_order", "kind": ""}
+{"id": "m0717", "text": "hey cancel 74820 right now pls, i forgot i already own that exact hardcover cookbook", "expected": "cancel_order", "kind": ""}
+{"id": "m0293", "text": "need replacement parts for my chair", "expected": "exchange_item", "kind": ""}
+{"id": "m0805", "text": "My budget is tighter than I thought this month, please cancel my order for the suede jacket.", "expected": "cancel_order", "kind": ""}
+{"id": "m0907", "text": "why hasn't my parrot cage moved from the origin facility in four days", "expected": "track_order", "kind": ""}
+{"id": "m0050", "text": "I just noticed I accidentally ordered a king duvet instead of a queen, please cancel it before shipping.", "expected": "cancel_order", "kind": ""}
+{"id": "m0545", "text": "I received order 37412 (the glass food containers) today and want to ship them back without a replacement.", "expected": "return_item", "kind": ""}
+{"id": "m0802", "text": "stop order 41209 asap", "expected": "cancel_order", "kind": ""}
+{"id": "m0762", "text": "Please cancel order 49103 immediately, I realized the dining table won't fit through my doorway.", "expected": "cancel_order", "kind": ""}
+{"id": "m0856", "text": "Can you help me return order 16829? It's the wooden rocking horse I received on Tuesday. My toddler took one look at it and burst into tears, so clearly that's a bust! I'd like to send it back for a refund please.", "expected": "return_item", "kind": ""}
+{"id": "m0492", "text": "where is order 90123", "expected": "track_order", "kind": ""}
+{"id": "m0963", "text": "cant log into my account pls help", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0411", "text": "Can you please abort order 31502 for the stainless steel thermos? I realized I already have three of them in the back of the pantry and really don't need a fourth one cluttering up the shelf.", "expected": "cancel_order", "kind": ""}
+{"id": "m0960", "text": "I've been refreshing the page all day and my record player hasn't moved an inch.", "expected": "track_order", "kind": ""}
+{"id": "m0721", "text": "hi i got the wireless mouse (order 31940) yesterday and the scroll wheel spins completely freely without scrolling the page at all. i'd like to get a working replacement sent out please.", "expected": "exchange_item", "kind": ""}
+{"id": "m0023", "text": "my parcel hasn't moved", "expected": "track_order", "kind": ""}
+{"id": "m0656", "text": "Hello, excuse my English. Ten minutes ago I order one big winter coat and two pair of wool sock, order number 22918. Then I see my brother already buy coat for me as surprise! Please cancel my order now before courier take it. Thank you very much.", "expected": "cancel_order", "kind": ""}
+{"id": "m0031", "text": "This belt is too short.", "expected": "exchange_item", "kind": ""}
+{"id": "m0841", "text": "hey sorry to be annoying but please cancel order 84621 for the wireless mouse. i found my old one under the couch cushion literally two minutes after paying for the new one lol", "expected": "cancel_order", "kind": ""}
+{"id": "m0761", "text": "I tried on the velvet dress from order 81920 and I can't even zip it up past my ribs.", "expected": "exchange_item", "kind": ""}
+{"id": "m0312", "text": "Can you look into why order 77123 hasn't had a single scan since it left the depot?", "expected": "track_order", "kind": ""}
+{"id": "m0220", "text": "Good morning, I placed an order for four hardcover cookbooks on the 14th. I didn't realize it was a bank holiday weekend, so I'm just checking how much that pushed back my delivery date. When should I expect them?", "expected": "track_order", "kind": ""}
+{"id": "m0077", "text": "can u send a return label for the desk organizer pls, i bought it on impulse and changed my mind", "expected": "return_item", "kind": ""}
+{"id": "m0172", "text": "hi there! my running shorts from order 90512 are way too loose so i want to exchange them for a medium, and also can you check when my separate order 90884 (the water bottle) is supposed to be delivered?", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0309", "text": "Good evening, I placed order 12840 for an oak nightstand yesterday. My wife measured the gap next to our bed today and it's two inches too narrow for this table. Please cancel the order before the freight company picks it up.", "expected": "cancel_order", "kind": ""}
+{"id": "m0332", "text": "Hello, can you please void my order #66198 for the record player? It still says processing.", "expected": "cancel_order", "kind": ""}
+{"id": "m0398", "text": "Why is the delivery taking so long for a simple pair of wool socks?", "expected": "track_order", "kind": ""}
+{"id": "m0933", "text": "stop my parcel before dispatch", "expected": "cancel_order", "kind": ""}
+{"id": "m0692", "text": "i am so confused right now, i ordered a set of six crystal wine glasses under order 59201 and when i opened the box there was a plastic dog bowl and a pack of AA batteries inside?!", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0810", "text": "Good afternoon, I received my order #92108 for the set of hardcover mystery novels. I didn't realize the print size was going to be this tiny, and I can't read them comfortably without straining my eyes. How do I return them?", "expected": "return_item", "kind": ""}
+{"id": "m0512", "text": "stop the shipment on my winter coat order 52910, i found my old one in the attic", "expected": "cancel_order", "kind": ""}
+{"id": "m0531", "text": "Arrival window for my mirror?", "expected": "track_order", "kind": ""}
+{"id": "m0593", "text": "Can I get black instead?", "expected": "exchange_item", "kind": ""}
+{"id": "m0511", "text": "hi i opened the espresso machine box and changed my mind completely, how do i return it for a refund?", "expected": "return_item", "kind": ""}
+{"id": "m0342", "text": "The mechanical keyboard arrived with the spacebar completely snapped off, please send a replacement.", "expected": "exchange_item", "kind": ""}
+{"id": "m0083", "text": "hey my wireless speaker order 67412 hasn't had a tracking update in four days, where is it? also i tried to buy a charging dock just now and my gift card code keeps saying invalid, can you check why?", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0267", "text": "hi there, I'm trying to organize a really big bulk order for my small bakery and have a bunch of weird custom questions. Is there a human representative I can chat with or call to go over everything?", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0551", "text": "these hiking boots are too narrow", "expected": "exchange_item", "kind": ""}
+{"id": "m0099", "text": "Order 77312 arrived with a broken handle on the mug, could you please mail me a new one?", "expected": "exchange_item", "kind": ""}
+{"id": "m0635", "text": "hi cancel order 18294 pls, i didn't realize the mirror was that heavy and dont want it", "expected": "cancel_order", "kind": ""}
+{"id": "m0595", "text": "Hi, please cancel my pending order 39501 for the velvet evening dress—the event was called off. And on my earlier order 38104, the silver necklace arrived with a snapped clasp so could you send a replacement?", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0991", "text": "Hello, I need to cancel my order of six wine glasses before you pack them up.", "expected": "cancel_order", "kind": ""}
+{"id": "m0649", "text": "I'm getting really annoyed here. My order #30491 for the noise cancelling headphones was promised for today. I stayed home instead of going into the office specifically to sign for it, and now the site says 'delivery date unavailable'. What happened?", "expected": "track_order", "kind": ""}
+{"id": "m0884", "text": "Can you stop the dispatch of my wireless earbuds? Order number is 76301.", "expected": "cancel_order", "kind": ""}
+{"id": "m0490", "text": "hey i received the camping tent yesterday and decided not to go camping after all, how do i return it", "expected": "return_item", "kind": ""}
+{"id": "m0107", "text": "exchange my slippers for size 10", "expected": "exchange_item", "kind": ""}
+{"id": "m0349", "text": "Is the wool coat machine washable?", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0857", "text": "hoodie is way too baggy", "expected": "exchange_item", "kind": ""}
+{"id": "m0597", "text": "can i exchange for white curtains", "expected": "exchange_item", "kind": ""}
+{"id": "m0944", "text": "Can I speak to a live person?", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0599", "text": "Why does my parcel say it's in another city three hours away from me?", "expected": "track_order", "kind": ""}
+{"id": "m0655", "text": "these boots are way too tight", "expected": "exchange_item", "kind": ""}
+{"id": "m0314", "text": "halt the stroller order pls", "expected": "cancel_order", "kind": ""}
+{"id": "m0776", "text": "I no longer want order 84712.", "expected": "cancel_order", "kind": ""}
+{"id": "m0065", "text": "I'm really annoyed because I paid for gift wrapping and a handwritten birthday card on order 16829, and the gift arrived in a plain brown shipping box with the price tag still stuck on it!", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0155", "text": "Hello, I need to cancel order 49810 for the wooden chopping board. I saw on the confirmation email that it's glued strips of wood rather than a single solid piece, so I'd rather not have it sent.", "expected": "cancel_order", "kind": ""}
+{"id": "m0952", "text": "hey i got the wooden chopping board today and it's way too bulky for my counter, returning it pls", "expected": "return_item", "kind": ""}
+{"id": "m0016", "text": "sorry to mess you around but please cancel the slow cooker i bought last night", "expected": "cancel_order", "kind": ""}
+{"id": "m0061", "text": "my wife ordered some kitchen knives under #68219, could you let us know the delivery date?", "expected": "track_order", "kind": ""}
+{"id": "m0814", "text": "Hi, I opened my parcel for order 39501 (the set of four linen napkins) and there's a bright red ink stain right in the middle of two of the napkins even though the plastic wrap was sealed.", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0114", "text": "Hi there, I received my wool overcoat under order #48291 this morning. I ordered my usual medium, and while the shoulders feel okay, the sleeves are about two inches too short and it pulls tightly whenever I button it up.", "expected": "exchange_item", "kind": ""}
+{"id": "m0196", "text": "I received the baby stroller (order 51620) yesterday and tried folding it up a few times, and it's way too complicated to do one-handed while holding a baby. I want to return it for a refund and buy a simpler one.", "expected": "return_item", "kind": ""}
+{"id": "m0075", "text": "Can I swap for a large?", "expected": "exchange_item", "kind": ""}
+{"id": "m0034", "text": "I'd like to stop order 15829 before it gets packed—I've decided to go with a different style.", "expected": "cancel_order", "kind": ""}
+{"id": "m0262", "text": "The bamboo laundry hamper arrived missing its lid, please send a replacement or the missing piece.", "expected": "exchange_item", "kind": ""}
+{"id": "m0611", "text": "want the red scarf instead", "expected": "exchange_item", "kind": ""}
+{"id": "m0518", "text": "hi, sorry to dump two things on you! first, how do i mail back the weighted blanket from order 40192 for a refund? second, can you tell me if you ship to PO boxes for future orders?", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0815", "text": "why is my box so late", "expected": "track_order", "kind": ""}
+{"id": "m0125", "text": "Good afternoon, I'm an older gentleman and not very good with these online tracking websites. I ordered a pair of orthopedic slippers last Thursday, order number 19482. Would you be so kind as to check if they are on their way to me yet?", "expected": "track_order", "kind": ""}
+{"id": "m0354", "text": "hi i received the brass mirror (order 38201) today and the gold tone is way more yellow than brushed brass, doesn't match my bathroom fixtures at all. how do i pack this up and send it back for a refund?", "expected": "return_item", "kind": ""}
+{"id": "m0809", "text": "hi, i ordered a set of linen bedsheets earlier today (order 79410) and just realized i forgot to apply my birthday voucher, and honestly the full price is more than i wanted to spend anyway. please just cancel the order before it ships.", "expected": "cancel_order", "kind": ""}
+{"id": "m0670", "text": "Good evening, I'd like to return the hardcover cookbook I received today; I didn't realize it had no photos.", "expected": "return_item", "kind": ""}
+{"id": "m0376", "text": "dont bother sending the drill", "expected": "cancel_order", "kind": ""}
+{"id": "m0850", "text": "hey there i received the mechanical keyboard today (order 91304) and you guys accidentally sent me the white one instead of the matte black one i ordered! can i send this white one back and get the black one?", "expected": "exchange_item", "kind": ""}
+{"id": "m0024", "text": "hi there i got the suede loafers today and they aren't comfortable at all, how do i mail them back?", "expected": "return_item", "kind": ""}
+{"id": "m0435", "text": "hey is it possible to exchange my oak coffee table for the walnut finish instead?", "expected": "exchange_item", "kind": ""}
+{"id": "m0447", "text": "ugh i'm so annoyed, I ordered a size 12 pair of winter boots (order 59201) and they feel more like a size 10! My toes are completely jammed against the front and I can't even wear thick socks with them.", "expected": "exchange_item", "kind": ""}
+{"id": "m0781", "text": "wheres my package??", "expected": "track_order", "kind": ""}
+{"id": "m0971", "text": "Returning the frying pan, no replacement.", "expected": "return_item", "kind": ""}
+{"id": "m0162", "text": "Where can I download my VAT invoice?", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0795", "text": "The baby crib arrived this morning and my partner prefers a different style, so we're returning it for a refund.", "expected": "return_item", "kind": ""}
+{"id": "m0967", "text": "Returning the bike helmet, no swap.", "expected": "return_item", "kind": ""}
+{"id": "m0124", "text": "where is my son's bike", "expected": "track_order", "kind": ""}
+{"id": "m0079", "text": "hey can u help me exchange order 41720? i got the blackout curtains in light grey today and realized they let too much morning sun through compared to darker colours—can i swap them for charcoal?", "expected": "exchange_item", "kind": ""}
+{"id": "m0651", "text": "I got the heated mattress pad (order 24618) today and ordered a twin size by mistake when I needed a full size for my guest bed. How do I mail this back and get the full size sent out?", "expected": "exchange_item", "kind": ""}
+{"id": "m0135", "text": "cancel order 1209, update my email", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0086", "text": "i wanna return these headphones", "expected": "return_item", "kind": ""}
+{"id": "m0056", "text": "return my curtains, cancel the blinds", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0278", "text": "The tailored blazer from order 50912 pulls badly across the back when I move my arms.", "expected": "exchange_item", "kind": ""}
+{"id": "m0861", "text": "Can you cancel the reading glasses I ordered an hour ago? I got the prescription strength wrong.", "expected": "cancel_order", "kind": ""}
+{"id": "m0733", "text": "My son's new sneakers arrived this afternoon and his toes are squished right against the front.", "expected": "exchange_item", "kind": ""}
+{"id": "m0345", "text": "return order 3310 and track 3319", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0272", "text": "hi there, my order 86012 for the dog crate arrived today. i bought the medium size thinking it would be plenty of room for my terrier, and he can barely stand up inside it! can i swap it for the large?", "expected": "exchange_item", "kind": ""}
+{"id": "m0169", "text": "The chair leg arrived totally cracked.", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0652", "text": "stop order 73918 pls", "expected": "cancel_order", "kind": ""}
+{"id": "m0686", "text": "Could you please email me a prepaid return label for order #39201? I don't want a replacement.", "expected": "return_item", "kind": ""}
+{"id": "m0039", "text": "hey quick question about order 35812, i accidentally typed my work address at first and then changed it on the site right away, did that mess up the shipping or is my camera bag still going to arrive on Friday like it says?", "expected": "track_order", "kind": ""}
+{"id": "m0888", "text": "no bots please, real person only", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0299", "text": "I have a complicated situation with my account and need a live agent to walk me through it.", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0617", "text": "want refund, sending the fan back", "expected": "return_item", "kind": ""}
+{"id": "m0392", "text": "swimsuit is way too small", "expected": "exchange_item", "kind": ""}
+{"id": "m0569", "text": "hey so i bought a pair of winter boots on the 12th and paid extra for fast shipping because we are going to the mountains this weekend, the status has been stuck on processing for four days straight and i really need to know when they will get here", "expected": "track_order", "kind": ""}
+{"id": "m0311", "text": "Please stop order #30914.", "expected": "cancel_order", "kind": ""}
+{"id": "m0594", "text": "Hello, I am waiting for my winter coat order 39481, can you check where it is?", "expected": "track_order", "kind": ""}
+{"id": "m0726", "text": "Please help me return order 12940. The stainless steel thermos arrived today and the lid is really difficult to twist open with my arthritis. I don't want another one of the same design, just a refund once I send it back.", "expected": "return_item", "kind": ""}
+{"id": "m0068", "text": "get me a live agent asap", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0432", "text": "yo the electric kettle i got today (order 28519) smells strongly of plastic even after boiling water three times! i'm definitely not keeping this and don't want a replacement, how do i send it back for a refund?", "expected": "return_item", "kind": ""}
+{"id": "m0759", "text": "the dress is way too short", "expected": "exchange_item", "kind": ""}
+{"id": "m0252", "text": "ugh this bot isnt helping at all, get me a real customer service rep immediately", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0383", "text": "Could you cancel the weighted blanket under order 70412? I realized it's way too heavy for me.", "expected": "cancel_order", "kind": ""}
+{"id": "m0580", "text": "hi can u cancel order 70192 (the electric kettle) asap? i just realized it ships from overseas and won't get here for two weeks, and i need a kettle today.", "expected": "cancel_order", "kind": ""}
+{"id": "m0433", "text": "has the stroller left warehouse", "expected": "track_order", "kind": ""}
+{"id": "m0990", "text": "can a human help me pls", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0250", "text": "Please help me mail back order 42910, the flannel pajamas arrived today and I don't like the pattern.", "expected": "return_item", "kind": ""}
+{"id": "m0647", "text": "I received my parcel today and one of the two bath towels I paid for is missing.", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0668", "text": "hi there can i switch my brown leather wallet from order 61820 for the black one?", "expected": "exchange_item", "kind": ""}
+{"id": "m0459", "text": "Representative please!", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0983", "text": "i accidentally ordered three packs of coffee beans instead of one on order 58719, honestly just cancel the whole order before it ships because i don't want to deal with sorting out quantities.", "expected": "cancel_order", "kind": ""}
+{"id": "m0573", "text": "Hi there, I have two quick things: first, I ordered a brass floor lamp under #48291 last week and it still hasn't arrived, so I'd love to know where it is. Second, please cancel order #49102 for the velvet curtains before they ship.", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0094", "text": "hello i buy a blue dress for my sister wedding when it will arrive to my house", "expected": "track_order", "kind": ""}
+{"id": "m0575", "text": "Could I swap the queen duvet cover in order 64192 for a king size one?", "expected": "exchange_item", "kind": ""}
+{"id": "m0870", "text": "dont send the sofa anymore", "expected": "cancel_order", "kind": ""}
+{"id": "m0331", "text": "the dog collar is too small", "expected": "exchange_item", "kind": ""}
+{"id": "m0046", "text": "Hello! I buy a leather belt and two cotton shirt for my brother. Order number is 83901. The website say it arrive yesterday, I wait whole day at home and nobody knock my door. Can you check where is parcel now?", "expected": "track_order", "kind": ""}
+{"id": "m0502", "text": "hey there please cancel order 91304 for the cordless drill right now before it ships! and also can u check on my toolbox from order 89201 because it was supposed to arrive yesterday and still isn't here.", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0003", "text": "hey where is my order 29104? also i forgot to use my birthday voucher, can you apply it?", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0638", "text": "I need to cancel the standing desk I ordered last night before the courier picks it up.", "expected": "cancel_order", "kind": ""}
+{"id": "m0560", "text": "Ugh, the blackout curtains I received today (order 90512) are supposed to block all light, and when I held them up to the window you can literally see the streetlamp right through them. Don't bother sending another pair, I just want to return these and get refunded.", "expected": "return_item", "kind": ""}
+{"id": "m0373", "text": "Hi there, I placed order #40291 about ten minutes ago for a set of patio cushions and an umbrella. I just realized we are moving houses next month and won't even have a balcony at the new place, so please cancel the whole order before it ships.", "expected": "cancel_order", "kind": ""}
+{"id": "m0081", "text": "Good afternoon, I received my order #92108 for the set of bath towels. We ordered the stone grey colour, and it's much darker than we expected—could we exchange them for the ivory ones instead?", "expected": "exchange_item", "kind": ""}
+{"id": "m0529", "text": "did my order leave today", "expected": "track_order", "kind": ""}
+{"id": "m0720", "text": "late delivery on order 44812", "expected": "track_order", "kind": ""}
+{"id": "m0713", "text": "This winter parka arrived yesterday and it's way too bulky on me, I don't want another size, just a refund.", "expected": "return_item", "kind": ""}
+{"id": "m0232", "text": "hey so my order 71904 arrived today—the hiking boots are way too narrow so i need to swap them for a wide fit, and the wool hat doesn't suit me at all so i just want to return the hat for a refund.", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0660", "text": "hi there, my dog's orthopedic bed (order 43819) arrived today and my dog literally refuses to step on it, he just barks at it lol. it's completely clean and unused, how do i ship it back for my money back?", "expected": "return_item", "kind": ""}
+{"id": "m0202", "text": "can u check if my order 45120 is delayed because of the snowstorm", "expected": "track_order", "kind": ""}
+{"id": "m0129", "text": "returning the scented candles pls", "expected": "return_item", "kind": ""}
+{"id": "m0783", "text": "I thought I chose express shipping for the leather wallet, why isn't it here yet?", "expected": "track_order", "kind": ""}
+{"id": "m0158", "text": "Hi, I bought a wool area rug (order 69201) that was delivered on Monday. Once we unrolled it, we realized the pattern makes our small living room look super cluttered. How do we go about sending a rug back for a refund?", "expected": "return_item", "kind": ""}
+{"id": "m0608", "text": "Please stop order 19384 immediately. I accidentally left my old credit card selected at checkout and I don't want a $300 charge sitting on that card. The status still says 'order received', so please void it before anything gets packed.", "expected": "cancel_order", "kind": ""}
+{"id": "m0883", "text": "got a defective drill, replace pls", "expected": "exchange_item", "kind": ""}
+{"id": "m0279", "text": "Hi there, my order #48291 with the wool cardigan arrived this afternoon. I tried it on over a shirt and honestly the cut just looks really awkward on me. I don't want to swap it for another size or colour, I'd just like to mail it back for a refund.", "expected": "return_item", "kind": ""}
+{"id": "m0089", "text": "yo i got the snowboard jacket (order 95812) today and the pockets are super tiny, my phone doesn't even fit in them! not looking to swap it for another size, i just want to send it back and get refunded.", "expected": "return_item", "kind": ""}
+{"id": "m0466", "text": "The electric kettle arrived with a cracked lid hinge, please send me a replacement kettle.", "expected": "exchange_item", "kind": ""}
+{"id": "m0708", "text": "Need a replacement for cracked vase.", "expected": "exchange_item", "kind": ""}
+{"id": "m0748", "text": "You sent me the wrong item!", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0473", "text": "returning the sofa cushions pls", "expected": "return_item", "kind": ""}
+{"id": "m0399", "text": "still no sign of my order", "expected": "track_order", "kind": ""}
+{"id": "m0501", "text": "Good afternoon, I would like to stop order #75219 for the wool area rug. After looking at the photos again in daylight, the colour is much more orange than red and it will clash terribly with my sofa. Please cancel it.", "expected": "cancel_order", "kind": ""}
+{"id": "m0653", "text": "Could you please cancel order 14209 for the suede belt and leather wallet? I'm going to be travelling for work unexpectedly for the next three weeks and nobody will be around to receive the parcel.", "expected": "cancel_order", "kind": ""}
+{"id": "m0280", "text": "promo code SUMMER20 isnt working", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0622", "text": "hey why did my credit card get charged twice for the exact same order yesterday?", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0467", "text": "human agent needed right now", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0954", "text": "I received the wrong size hoodie so I want to exchange it, and also where is my backpack order?", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0225", "text": "Where are my curtains?!", "expected": "track_order", "kind": ""}
+{"id": "m0121", "text": "hey my wireless earbuds arrived and they hurt my ears, can i ship them back for a full refund pls", "expected": "return_item", "kind": ""}
+{"id": "m0640", "text": "Please void order 56821 for the bamboo dish rack. I thought my counter had enough space next to the sink, but I actually got a tape measure out after ordering and it won't fit at all. Don't ship it please.", "expected": "cancel_order", "kind": ""}
+{"id": "m0356", "text": "these socks are way too small", "expected": "exchange_item", "kind": ""}
+{"id": "m0495", "text": "yo i got the hiking backpack (order 87210) today and the hip belt is way too tight around my waist even when let all the way out, literally can't clip it.", "expected": "exchange_item", "kind": ""}
+{"id": "m0133", "text": "Could you please cancel order 26491 for the espresso machine before it leaves the warehouse? On a completely separate note, do you know if the matte black coffee grinder is dishwasher safe before I decide whether to buy it?", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0247", "text": "My package with the hiking boots was meant to be dropped off this afternoon, where is it?", "expected": "track_order", "kind": ""}
+{"id": "m0321", "text": "cancel my toaster order thx", "expected": "cancel_order", "kind": ""}
+{"id": "m0945", "text": "You shipped me a pair of men's hiking boots when I ordered a toddler's dollhouse.", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0378", "text": "My daughter tried on her new rain boots and they are way too big on her feet.", "expected": "exchange_item", "kind": ""}
+{"id": "m0525", "text": "hey i need a human to look at this, an automated system isn't going to understand", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0644", "text": "I was charged twice for order 48210.", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0109", "text": "Can I pay for a single order using two different gift cards at checkout?", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0085", "text": "hi there! i bought a box of fancy scented bath bombs and a robe (order 86501) as a gift for my friend, and i just found out she's severely allergic to lavender. please cancel the order before you pack it up!", "expected": "cancel_order", "kind": ""}
+{"id": "m0576", "text": "hey i'm returning the cordless drill i received yesterday, turns out my brother already gave me his old one", "expected": "return_item", "kind": ""}
+{"id": "m0434", "text": "Hello! Excuse me, I receive order 64710 yesterday, two linen bedsheet set. I open one to touch the fabric and it is too rough for my skin. I don't want change to other colour, I just want return both and have my money back.", "expected": "return_item", "kind": ""}
+{"id": "m0524", "text": "I'd like to return my wallet.", "expected": "return_item", "kind": ""}
+{"id": "m0836", "text": "why is my order 40281 taking so long?! i ordered a simple phone stand and a charging pad eight days ago. usually stuff from your shop arrives in 48 hours. what's the delay this time?", "expected": "track_order", "kind": ""}
+{"id": "m0702", "text": "hi i got the running shoes (order 58912) yesterday and wore them around the carpet for ten minutes, they just don't have enough arch support for me. i'm going to a specialty running store instead, so how do i return these?", "expected": "return_item", "kind": ""}
+{"id": "m0013", "text": "dont ship the curtains please", "expected": "cancel_order", "kind": ""}
+{"id": "m0521", "text": "Good morning, I'm an older customer and I'd much prefer to speak with someone over the phone.", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0768", "text": "hi sorry, i accidentally clicked through three different menus trying to find your phone number and ended up here. can you either give me a direct line to call or connect me to a live person in this chat?", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0581", "text": "hold off on shipping my boots", "expected": "cancel_order", "kind": ""}
+{"id": "m0365", "text": "The wooden chess set arrived missing the white queen, could you please send a replacement?", "expected": "exchange_item", "kind": ""}
+{"id": "m0592", "text": "Good afternoon, I placed order #94028 for a set of six crystal wine glasses yesterday. I've decided to cancel the dinner party I was hosting due to a family illness, so I no longer need them. Please stop the order before dispatch.", "expected": "cancel_order", "kind": ""}
+{"id": "m0574", "text": "I received the swimsuit today and the straps are way too short for my torso.", "expected": "exchange_item", "kind": ""}
+{"id": "m0757", "text": "Could you tell me if the leather boots run true to size before I place an order?", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0344", "text": "speak to someone please", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0758", "text": "Good morning, I received the garden hose (order 25104) this afternoon. I ordered the 25-foot hose thinking it would reach the back flowerbed, and it's way too short—can I swap it for the 50-foot one?", "expected": "exchange_item", "kind": ""}
+{"id": "m0191", "text": "My reading glasses arrived with a popped-out lens, could you please ship me a replacement pair?", "expected": "exchange_item", "kind": ""}
+{"id": "m0987", "text": "I'm returning the desk lamp.", "expected": "return_item", "kind": ""}
+{"id": "m0186", "text": "I'm really sorry, I need to cancel order 34182 for the slow cooker. I didn't notice it was the giant 8-quart size—I live alone and that thing is bigger than my sink! Please stop it before it ships.", "expected": "cancel_order", "kind": ""}
+{"id": "m0666", "text": "hi there, my order 86012 for the dog crate arrived today. it's way too heavy and bulky to take in the car like I planned, so I'm just going to return it and look for a soft-sided carrier somewhere else. return label pls?", "expected": "return_item", "kind": ""}
+{"id": "m0754", "text": "my vacuum never came today", "expected": "track_order", "kind": ""}
+{"id": "m0237", "text": "my robe drags on the floor", "expected": "exchange_item", "kind": ""}
+{"id": "m0697", "text": "Why is my shipment of art supplies stuck in customs or wherever it is right now?", "expected": "track_order", "kind": ""}
+{"id": "m0448", "text": "Can I return the floral tablecloth from order 15829 in exchange for the plain linen one?", "expected": "exchange_item", "kind": ""}
+{"id": "m0785", "text": "when does my coffee maker come", "expected": "track_order", "kind": ""}
+{"id": "m0245", "text": "can i swap my 5-quart slow cooker from order 84719 for the smaller 3-quart model?", "expected": "exchange_item", "kind": ""}
+{"id": "m0397", "text": "return label for order 48210 pls", "expected": "return_item", "kind": ""}
+{"id": "m0824", "text": "I received order 84102 (the espresso machine) on Monday. I watched a video on how to clean it and realized it's way more maintenance than I'm willing to do every morning. It's still brand new in the box—how do I send it back for a refund?", "expected": "return_item", "kind": ""}
+{"id": "m0454", "text": "Good morning, my husband received the leather loafers under #45019 yesterday. He tried them on around the living room and they are simply too narrow for his feet; his heels are rubbing already.", "expected": "exchange_item", "kind": ""}
+{"id": "m0453", "text": "I would like to cancel order 36712 for the cordless vacuum cleaner. I originally ordered it because mine stopped working, but my neighbor just showed me there was a sock stuck in the hose and now it works fine. Please don't ship it out.", "expected": "cancel_order", "kind": ""}
+{"id": "m0269", "text": "hi i need to stop order 65108 for the camping tent and sleeping bags. the weather forecast for the national park is literally nonstop thunderstorms all week so we scrapped the whole trip. please cancel before dispatch.", "expected": "cancel_order", "kind": ""}
+{"id": "m0422", "text": "hello i dont understand this chat robot, please let me speak with real person", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0229", "text": "no longer need order 34810", "expected": "cancel_order", "kind": ""}
+{"id": "m0877", "text": "Hi, please cancel my order 72610 for the flannel pajamas and slippers. I know it sounds silly, I just changed my mind completely after looking at my credit card bill this morning. It hasn't left the warehouse yet.", "expected": "cancel_order", "kind": ""}
+{"id": "m0334", "text": "stop the bike from leaving", "expected": "cancel_order", "kind": ""}
+{"id": "m0614", "text": "sorry to bother u but my husband ordered a grill cover under order #60291 and we have been getting rain all week, the site originally said it would be here Monday and now its Thursday, any clue why its delayed?", "expected": "track_order", "kind": ""}
+{"id": "m0439", "text": "Hello, I buy a wooden chess set for my father birthday. Order is 95103. It say delivery today, now is night time and still nothing come. Why it is late?", "expected": "track_order", "kind": ""}
+{"id": "m0474", "text": "Please stop shipment on my order of four bath towels, I changed my mind about the fabric.", "expected": "cancel_order", "kind": ""}
+{"id": "m0701", "text": "my wetsuit is way too snug", "expected": "exchange_item", "kind": ""}
+{"id": "m0682", "text": "hey can i return this black leather belt and get the dark brown one instead?", "expected": "exchange_item", "kind": ""}
+{"id": "m0743", "text": "My parcel with the mechanical keyboard arrived today, it's way too loud so I'm returning it for my money back.", "expected": "return_item", "kind": ""}
+{"id": "m0420", "text": "these sandals are way too narrow", "expected": "exchange_item", "kind": ""}
+{"id": "m0213", "text": "jacket is too big on me", "expected": "exchange_item", "kind": ""}
+{"id": "m0030", "text": "I got the cordless vacuum today and honestly it's too heavy for my wrists, I want to return it.", "expected": "return_item", "kind": ""}
+{"id": "m0010", "text": "order 61045 where is it", "expected": "track_order", "kind": ""}
+{"id": "m0122", "text": "whats your phone number to call", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0103", "text": "order 33190 delayed why", "expected": "track_order", "kind": ""}
+{"id": "m0092", "text": "when is the fan coming", "expected": "track_order", "kind": ""}
+{"id": "m0484", "text": "hello i got the ceramic teapot today and it's too small for my family, i want to return and get refund", "expected": "return_item", "kind": ""}
+{"id": "m0747", "text": "I want to speak to a human manager about the terrible experience I've had this week.", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0007", "text": "Good afternoon, I wish to return the reading glasses I received on Monday; I no longer need them.", "expected": "return_item", "kind": ""}
+{"id": "m0835", "text": "Can I replace my damaged toaster?", "expected": "exchange_item", "kind": ""}
+{"id": "m0886", "text": "i wanna cancel my microwave", "expected": "cancel_order", "kind": ""}
+{"id": "m0026", "text": "Cancel everything I just bought.", "expected": "cancel_order", "kind": ""}
+{"id": "m0338", "text": "Good afternoon, I ordered a wool scarf and matching beanie as an early holiday gift (order 73109). The courier website hasn't updated since it left the main warehouse on Monday. Could you tell me the expected arrival date?", "expected": "track_order", "kind": ""}
+{"id": "m0912", "text": "need a replacement for broken lamp", "expected": "exchange_item", "kind": ""}
+{"id": "m0509", "text": "hey can u swap order 54018 for me? i got the reading lamp in warm bronze today, and seeing it next to my silver bedframe I definitely want to switch it to the brushed nickel finish instead.", "expected": "exchange_item", "kind": ""}
+{"id": "m0264", "text": "Could someone from customer relations give me a ring? I'd rather explain this out loud.", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0327", "text": "where is 9102? also cancel 9105", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0628", "text": "Hi, I placed order #41928 over a week ago for a standing desk and an office chair. The confirmation email promised delivery by yesterday, but I haven't even received a notification that it left the warehouse. Could you tell me what is causing the delay?", "expected": "track_order", "kind": ""}
+{"id": "m0615", "text": "hi i received the suede belt from order 90412 and the buckle is too big, sending it back no exchange", "expected": "return_item", "kind": ""}
+{"id": "m0935", "text": "can u swap my dark blue backpack for the mustard yellow one? order 92810 just arrived today", "expected": "exchange_item", "kind": ""}
+{"id": "m0215", "text": "Is there a telephone number I can ring to talk directly with someone in your office?", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0372", "text": "swap my hat and return the scarf", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0740", "text": "can i return my new keyboard", "expected": "return_item", "kind": ""}
+{"id": "m0183", "text": "The wooden dining table arrived with deep scratches all over the tabletop, unbelievable!", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0415", "text": "return label needed for 61904", "expected": "return_item", "kind": ""}
+{"id": "m0616", "text": "parcel 11904 stuck in transit", "expected": "track_order", "kind": ""}
+{"id": "m0874", "text": "any news on my toaster", "expected": "track_order", "kind": ""}
+{"id": "m0831", "text": "the jacket is too tight around my shoulders, no need for a bigger size just let me send it back", "expected": "return_item", "kind": ""}
+{"id": "m0527", "text": "cancel my order of mugs", "expected": "cancel_order", "kind": ""}
+{"id": "m0792", "text": "I received the standing desk (order 26491) yesterday and when I opened the box, the wooden tabletop had a huge deep gouge right across the front edge. I don't want to cancel or anything, I'd just like a replacement tabletop shipped out.", "expected": "exchange_item", "kind": ""}
+{"id": "m0136", "text": "hi there! i got the silver pendant necklace (order 47291) yesterday and the chain is way shorter than I realized—it fits like a choker on me. I just want to send it back and get my money back, thanks.", "expected": "return_item", "kind": ""}
+{"id": "m0150", "text": "hey u guys used to have a phone number right at the top of the page and now i can't find it anywhere. can you connect me to a real agent or have someone ring me back?", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0148", "text": "Hello, I ordered some wool yarn and knitting needles on the 8th. I never received a shipping confirmation email, though the money definitely left my bank account. Could you please check whether my parcel has been dispatched yet?", "expected": "track_order", "kind": ""}
+{"id": "m0393", "text": "sending back the camping tent", "expected": "return_item", "kind": ""}
+{"id": "m0737", "text": "hello i want to send back the baby monitor i got last week, we never opened the box", "expected": "return_item", "kind": ""}
+{"id": "m0538", "text": "These running shoes are too narrow for me, don't send another pair I just want to return them.", "expected": "return_item", "kind": ""}
+{"id": "m0335", "text": "My wife and I ordered a set of patio chairs nearly three weeks ago. The first two chairs showed up on Tuesday, which was great, but the other two chairs and the little side table are nowhere to be found. Where is the rest of our shipment?", "expected": "track_order", "kind": ""}
+{"id": "m0483", "text": "hi i received the watercolor paint set yesterday and realized i already have these colours, returning for refund", "expected": "return_item", "kind": ""}
+{"id": "m0045", "text": "hi there, my dog's harness (order 43819) arrived today and even with all the straps adjusted to the max, I can't get the chest clip buckled around him. It's definitely too small.", "expected": "exchange_item", "kind": ""}
+{"id": "m0667", "text": "track my books and return the lamp", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0477", "text": "need return instructions for my curtains", "expected": "return_item", "kind": ""}
+{"id": "m0051", "text": "Can you escalate my chat to a team leader or manager as soon as possible please?", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0456", "text": "Hello, excuse my English. Today I receive the electric mixer order 70912, and the whisk attachment is bent so it hit the side of bowl when turn on. Please send me replacement whisk.", "expected": "exchange_item", "kind": ""}
+{"id": "m0240", "text": "please halt order 66104", "expected": "cancel_order", "kind": ""}
+{"id": "m0871", "text": "Hello, I'm waiting on order 53910 (my daughter's dollhouse) and would like to know the delivery date since her party is Saturday. Also, I received a chipped mug in order 51200 last week and need a replacement mug sent out.", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0619", "text": "how to mail back order 44812", "expected": "return_item", "kind": ""}
+{"id": "m0369", "text": "hey can someone from your support team give me a quick phone call this afternoon?", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0300", "text": "My neighbor got their parcel from you already even though we ordered the same day, where's mine?", "expected": "track_order", "kind": ""}
+{"id": "m0938", "text": "Can you please check on order 22018? I ordered a desk organizer and a pack of fountain pens. It has been eleven days and the status still just says 'order confirmed'. Did it get lost in the system or is it just backordered?", "expected": "track_order", "kind": ""}
+{"id": "m0548", "text": "Please stop shipment on order 39512 for the velvet curtains. I showed the colour swatch to my partner and he really dislikes dark green, so we're going to keep looking. It hasn't left your facility yet.", "expected": "cancel_order", "kind": ""}
+{"id": "m0847", "text": "Cancel my mirror order please.", "expected": "cancel_order", "kind": ""}
+{"id": "m0359", "text": "Hi there, I've tried using the help pages on your website and I just keep getting sent in loops. My situation with my recent furniture delivery is kind of complicated, so could you please connect me with a real human agent who can listen?", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0681", "text": "Need a new replacement mirror.", "expected": "exchange_item", "kind": ""}
+{"id": "m0819", "text": "Please halt order 29018 for the brass cabinet handles. Our kitchen contractor just called and told us our cabinets have a totally different hole spacing, so these won't work at all. Don't send them out please.", "expected": "cancel_order", "kind": ""}
+{"id": "m0909", "text": "Can an advisor ring me?", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0896", "text": "track 7721 and cancel 7728 asap", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0195", "text": "sorry i have to cancel my order for the velvet dress, the wedding got postponed", "expected": "cancel_order", "kind": ""}
+{"id": "m0499", "text": "Has my sofa shipped yet?", "expected": "track_order", "kind": ""}
+{"id": "m0425", "text": "is my chair arriving today", "expected": "track_order", "kind": ""}
+{"id": "m0825", "text": "I need to cancel order 43910 for the noise-cancelling headphones. I just realized they don't have a standard headphone jack for airplane screens, which is the main reason I wanted them. Please stop them before they leave the warehouse.", "expected": "cancel_order", "kind": ""}
+{"id": "m0452", "text": "Can you stop order 27381 from going out? I bought the wrong voltage toaster by mistake.", "expected": "cancel_order", "kind": ""}
+{"id": "m0396", "text": "I received the blackout blinds this morning and changed my mind about installing them. How do I send them back?", "expected": "return_item", "kind": ""}
+{"id": "m0807", "text": "My order 92810 of six wine glasses arrived safely, but I've decided not to keep them. Return label please?", "expected": "return_item", "kind": ""}
+{"id": "m0430", "text": "Sorry about this, I placed order 63819 twenty minutes ago for a folding bike. I just realized my apartment building doesn't allow bikes in the elevator or hallway, so I have nowhere to keep it. Please cancel it right away.", "expected": "cancel_order", "kind": ""}
+{"id": "m0059", "text": "hi i ordered a toy kitchen for my toddler nearly two weeks ago and paid for tracked shipping, but the number you sent me isn't recognized by the courier's website at all. can you tell me where the box actually is?", "expected": "track_order", "kind": ""}
+{"id": "m0570", "text": "Please abort my mattress order.", "expected": "cancel_order", "kind": ""}
+{"id": "m0980", "text": "The jeans I got are too tight so I need a large, plus I want to return the belt.", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0290", "text": "returning the dog bed i received", "expected": "return_item", "kind": ""}
+{"id": "m0095", "text": "I received the standing desk (order 77819) yesterday afternoon. Once I opened the box and saw how massive the tabletop actually is, I realized there's no way it'll fit in my spare room. How do I send it back and get my money back?", "expected": "return_item", "kind": ""}
+{"id": "m0937", "text": "Can you check why my parcel with the ceramic mugs is delayed in transit?", "expected": "track_order", "kind": ""}
+{"id": "m0408", "text": "returning my vacuum cleaner tomorrow", "expected": "return_item", "kind": ""}
+{"id": "m0210", "text": "I bought a set of bath towels last week and have no idea when they're turning up.", "expected": "track_order", "kind": ""}
+{"id": "m0275", "text": "hi there, please cancel order 81904 for the dog raincoat. i know i asked last week about tracking a leash, this is a totally different order i placed this morning and i just realized my dog hates wearing coats.", "expected": "cancel_order", "kind": ""}
+{"id": "m1000", "text": "Good morning, I noticed on my profile that my old email address is still listed as the primary login, and whenever I click 'Change Email' I never receive the verification link at my new address.", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0584", "text": "update on the winter gloves", "expected": "track_order", "kind": ""}
+{"id": "m0171", "text": "Is my parcel of scented candles actually out for delivery right now?", "expected": "track_order", "kind": ""}
+{"id": "m0222", "text": "Hello, I received order 75390 (the watercolor paint set and sketchbooks) yesterday. It was supposed to be a gift for my niece, but her parents just told me she's into pottery now, not painting! How do I mail it back for a refund?", "expected": "return_item", "kind": ""}
+{"id": "m0793", "text": "please replace my shattered dinner plates", "expected": "exchange_item", "kind": ""}
+{"id": "m0185", "text": "I received the weighted blanket (order 82610) this morning and there's a big rip along one of the seams with glass beads spilling out everywhere! Please send me a replacement blanket that isn't torn.", "expected": "exchange_item", "kind": ""}
+{"id": "m0712", "text": "return my order 70129 for refund", "expected": "return_item", "kind": ""}
+{"id": "m0565", "text": "i am returning the record player", "expected": "return_item", "kind": ""}
+{"id": "m0992", "text": "need to send back my microwave", "expected": "return_item", "kind": ""}
+{"id": "m0523", "text": "still waiting for my watch", "expected": "track_order", "kind": ""}
+{"id": "m0277", "text": "Return label for my mattress pad?", "expected": "return_item", "kind": ""}
+{"id": "m0070", "text": "Could you please cancel order 27941 for the cast iron grill pan? I just found out it doesn't work well on glass-top stoves because it can scratch them, and I'm renting this apartment. Please stop the shipment.", "expected": "cancel_order", "kind": ""}
+{"id": "m0205", "text": "Good afternoon, could I arrange a phone call with an advisor regarding a large furniture order?", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0591", "text": "switch my duvet to king size", "expected": "exchange_item", "kind": ""}
+{"id": "m0283", "text": "hello i accidentally unsubscribe from your newsletter and want to sign up again for sale alerts", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0972", "text": "hello, can someone call my mobile? typing on this tiny screen is too hard for me", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0588", "text": "Please help me swap order 12940. The stainless steel thermos arrived today in matte white, and I realized white is going to get filthy in my work bag—can I exchange it for the brushed steel one?", "expected": "exchange_item", "kind": ""}
+{"id": "m0632", "text": "yo i received order 88219 today and the mechanical keyboard has two 'E' keys and no 'R' key at all! literally how does that even pass quality control lol", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0440", "text": "send back my coat for refund", "expected": "return_item", "kind": ""}
+{"id": "m0134", "text": "Good morning, please cancel my order #25418 for the heated throw blanket as soon as possible.", "expected": "cancel_order", "kind": ""}
+{"id": "m0115", "text": "I realized I won't be home all month so please don't send out my patio furniture order.", "expected": "cancel_order", "kind": ""}
+{"id": "m0834", "text": "Hi, is the linen tablecloth I ordered on the 10th going to arrive before the weekend?", "expected": "track_order", "kind": ""}
+{"id": "m0072", "text": "Is the oak coffee table coming this week or next week? I need to clear the hallway.", "expected": "track_order", "kind": ""}
+{"id": "m0984", "text": "i need the arrival time for my new mattress because i have to let the driver into the building", "expected": "track_order", "kind": ""}
+{"id": "m0873", "text": "swap the lamp for brass colour", "expected": "exchange_item", "kind": ""}
+{"id": "m0533", "text": "how do i send these boots back", "expected": "return_item", "kind": ""}
+{"id": "m0939", "text": "actually dont send the watch", "expected": "cancel_order", "kind": ""}
+{"id": "m0377", "text": "Hello, I'm writing about order 53910 for the set of six crystal wine glasses. The box looked fine from the outside, but when I unpacked them, two of the glasses had snapped stems. Could you please send out two replacement glasses?", "expected": "exchange_item", "kind": ""}
+{"id": "m0461", "text": "The cordless vacuum cleaner won't even turn on out of the box, please send a replacement unit.", "expected": "exchange_item", "kind": ""}
+{"id": "m0803", "text": "hi can u exchange the pink watercolor set for the classic earth tones palette? order 29104", "expected": "exchange_item", "kind": ""}
+{"id": "m0235", "text": "hi there, can I bypass the automated assistant and chat directly with a staff member?", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0901", "text": "The desk fan arrived with a bent blade that scrapes the cage, please send a replacement.", "expected": "exchange_item", "kind": ""}
+{"id": "m0838", "text": "how can i ship this back", "expected": "return_item", "kind": ""}
+{"id": "m0180", "text": "actually forget about the desk fan, the heatwave broke so please stop that order before dispatch", "expected": "cancel_order", "kind": ""}
+{"id": "m0996", "text": "hi there, could you please hand this chat over to a real staff member? I have a disability that makes navigating automated chat trees really difficult, and a quick chat with a human agent would be so much easier.", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0917", "text": "i wanna talk to an actual person", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0132", "text": "hey pls stop order 87312 for the watercolor paint set and brushes. i was buying it for an art class that just got cancelled due to low enrollment, so i have no use for it now.", "expected": "cancel_order", "kind": ""}
+{"id": "m0777", "text": "Return request for order 55412.", "expected": "return_item", "kind": ""}
+{"id": "m0239", "text": "Could you start a return for the portable heater I received on Tuesday? I just want a refund.", "expected": "return_item", "kind": ""}
+{"id": "m0469", "text": "drop order 55209 before it ships", "expected": "cancel_order", "kind": ""}
+{"id": "m0583", "text": "the bike helmet is too tight", "expected": "exchange_item", "kind": ""}
+{"id": "m0889", "text": "hi i received the flannel trousers from order 89104 today. the waistband is way too tight and honestly i don't even love the grey colour in person, so skip the exchange and just tell me how to return them for a refund.", "expected": "return_item", "kind": ""}
+{"id": "m0401", "text": "any idea when my scarf arrives", "expected": "track_order", "kind": ""}
+{"id": "m0328", "text": "please cancel my garden hose", "expected": "cancel_order", "kind": ""}
+{"id": "m0347", "text": "do you price match other stores", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0811", "text": "When is the slow cooker expected to arrive? I haven't gotten any updates since purchase.", "expected": "track_order", "kind": ""}
+{"id": "m0088", "text": "hey there, I'm thinking of ordering the folding camping table for a beach trip—does the aluminum frame resist saltwater rust, and does it come with a carrying bag with a shoulder strap?", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0855", "text": "please tell me where to ship back my kitchen knives, i decided to keep my old set instead", "expected": "return_item", "kind": ""}
+{"id": "m0064", "text": "These corduroy pants arrived today and they're huge in the waist, they literally fall down.", "expected": "exchange_item", "kind": ""}
+{"id": "m0852", "text": "Good morning, could you tell me the current whereabouts of my porcelain dinnerware set?", "expected": "track_order", "kind": ""}
+{"id": "m0388", "text": "Good afternoon, I'd like to return the porcelain dinnerware set from order 14720 for a full refund—no replacement needed. While I'm here, I noticed I was billed twice on my bank statement for that order, can you look into that too?", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0087", "text": "how to post back the kettle", "expected": "return_item", "kind": ""}
+{"id": "m0144", "text": "Ugh, I just double-checked the dimensions on the oak coffee table I bought an hour ago (order 54019) and it is way too wide for my tiny living room. Since it hasn't shipped yet, could you please cancel it so I don't have to ship a giant table back?", "expected": "cancel_order", "kind": ""}
+{"id": "m0409", "text": "hi i just ordered a pair of linen trousers (order 92104) five minutes ago and realized I accidentally clicked size 14 instead of size 10. Please cancel the order before it gets packed so it doesn't even leave your depot.", "expected": "cancel_order", "kind": ""}
+{"id": "m0350", "text": "hello please cancel my winter coat order 81920, and also tell me how to reset my account password", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0514", "text": "return my boots, exchange the jacket", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0266", "text": "Could you please help me return order 16492? The wool beanie arrived today and it slides right off my head. I don't want a different size or colour, I just want to post it back and get refunded.", "expected": "return_item", "kind": ""}
+{"id": "m0675", "text": "hi i received the wrong colour bath towels, i ordered sage green not white, please send the green ones", "expected": "exchange_item", "kind": ""}
+{"id": "m0786", "text": "I ordered a blue wireless speaker and you guys sent me a pink hairdryer instead!", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0880", "text": "hello can you tell me exact day when my toaster oven will reach my address", "expected": "track_order", "kind": ""}
+{"id": "m0710", "text": "I want to swap the medium sweater for a large, and also cancel the scarf I ordered an hour ago.", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0629", "text": "i need to cancel order 41829 for the wooden chessboard right now. i just realized it's a miniature travel size and not a full-sized board, which won't work for my dad's eyesight. please stop it from shipping!", "expected": "cancel_order", "kind": ""}
+{"id": "m0690", "text": "transfer me to an agent now", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0636", "text": "the beanie is tight on my head", "expected": "exchange_item", "kind": ""}
+{"id": "m0037", "text": "Hello, I received order 75390 (the wooden train set) yesterday. Two of the wooden track connectors are snapped right off so the tracks won't link together. My grandson is super excited for it, so please send a replacement set!", "expected": "exchange_item", "kind": ""}
+{"id": "m0097", "text": "Why does order 81204 say 'held at depot per customer request'? I never requested anything! I've been waiting for my winter boots all week. Can you find out why it's being held there and when it'll be delivered?", "expected": "track_order", "kind": ""}
+{"id": "m0928", "text": "hello, i got the stainless steel frying pan from order 74208 yesterday. i didn't realize how heavy stainless steel is and my arthritic wrist just can't lift it with food inside. how can i mail it back to you for a refund?", "expected": "return_item", "kind": ""}
+{"id": "m0965", "text": "exchange boots for 9, track my coat", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0457", "text": "hi there, sorry to be difficult, i ordered a pair of suede ankle boots (order 74103) this morning and then read that suede gets ruined in the rain, and it rains here like 200 days a year. please cancel before it ships!", "expected": "cancel_order", "kind": ""}
+{"id": "m0209", "text": "Hello, can you tell me if my order 70314 is arriving before 5pm today?", "expected": "track_order", "kind": ""}
+{"id": "m0067", "text": "hi i'm confused, i got an email saying my dog's raincoat was delivered to a parcel locker, wait no it says 'en route to parcel locker' since Wednesday. how long does it take to put a package in a locker?", "expected": "track_order", "kind": ""}
+{"id": "m0612", "text": "where is my sofa? cancel the pillows", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0504", "text": "return the coffee maker please", "expected": "return_item", "kind": ""}
+{"id": "m0486", "text": "Could you give me an update on when my daughter's dollhouse is scheduled to arrive?", "expected": "track_order", "kind": ""}
+{"id": "m0929", "text": "Hi there, I just opened order #48291 and I'm really upset—the porcelain teapot I bought as a gift has a massive crack running down the spout and handle. It was barely wrapped in any bubble wrap at all.", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0572", "text": "please cancel order 67412 right away!! i paid for express delivery because the website said it would get here tomorrow, and now the confirmation email says next Wednesday. That's completely useless to me so don't even bother dispatching it.", "expected": "cancel_order", "kind": ""}
+{"id": "m0571", "text": "any tracking info for 50911", "expected": "track_order", "kind": ""}
+{"id": "m0913", "text": "this raincoat is way too wide", "expected": "exchange_item", "kind": ""}
+{"id": "m0858", "text": "dont need the drill, returning it", "expected": "return_item", "kind": ""}
+{"id": "m0463", "text": "ugh the zipper on this brand new backpack broke the very first time I tried opening it", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0546", "text": "sending the bookshelf back please", "expected": "return_item", "kind": ""}
+{"id": "m0703", "text": "I'm leaving town on Saturday and really need to know if my suitcase will make it in time.", "expected": "track_order", "kind": ""}
+{"id": "m0621", "text": "hello, can you tell me if the replacement water filters you sell fit the older 2022 model glass water pitcher, or only the newer version currently listed on your site?", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0532", "text": "hi there! i ordered a pair of hiking trousers under #90512 and they arrived yesterday. i usually wear a 32 waist in every brand, so I'm really surprised that these are super tight around the hips and won't even button comfortably.", "expected": "exchange_item", "kind": ""}
+{"id": "m0993", "text": "The estimated delivery date for my blender passed two days ago and still no box.", "expected": "track_order", "kind": ""}
+{"id": "m0325", "text": "Could you please replace order 30491? The cast iron Dutch oven arrived this morning with a big chunk of enamel chipped right off the inside bottom. I still want the pot, just one that isn't damaged.", "expected": "exchange_item", "kind": ""}
+{"id": "m0066", "text": "sorry to be a pain but my sister already bought the baby monitor, please cancel mine", "expected": "cancel_order", "kind": ""}
+{"id": "m0326", "text": "My gaming headset arrived with a buzzing noise in the right ear, I need a replacement sent out.", "expected": "exchange_item", "kind": ""}
+{"id": "m0680", "text": "Can someone call me back?", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0586", "text": "Sending the blender back for refund.", "expected": "return_item", "kind": ""}
+{"id": "m0336", "text": "The dog raincoat arrived today and it barely covers half of my dog's back.", "expected": "exchange_item", "kind": ""}
+{"id": "m0165", "text": "cancel the books i just ordered", "expected": "cancel_order", "kind": ""}
+{"id": "m0084", "text": "One of the wooden dining chairs arrived with a split leg, please send a replacement chair.", "expected": "exchange_item", "kind": ""}
+{"id": "m0110", "text": "hi can u help me return the scented bath bombs i got? the smell is way too strong for me", "expected": "return_item", "kind": ""}
+{"id": "m0257", "text": "i want my money back, returning", "expected": "return_item", "kind": ""}
+{"id": "m0441", "text": "Could you check if my bike helmet has left the fulfillment center yet?", "expected": "track_order", "kind": ""}
+{"id": "m0821", "text": "We ordered four patio cushions last Wednesday and still haven't received a dispatch notice.", "expected": "track_order", "kind": ""}
+{"id": "m0305", "text": "oh no i accidentally clicked buy twice on the espresso machine, please cancel the second order 55102", "expected": "cancel_order", "kind": ""}
+{"id": "m0417", "text": "Good afternoon, I received the set of bath towels (order 49312) yesterday. They are much thinner than my old towels and don't feel plush at all. I've left the tags on—could you tell me how to return them?", "expected": "return_item", "kind": ""}
+{"id": "m0371", "text": "Hello, I ordered a silver pendant necklace as a graduation gift. The tracking history shows it cleared the sorting facility three days ago and there have been no updates since. Could you check if it's still on schedule to arrive tomorrow?", "expected": "track_order", "kind": ""}
+{"id": "m0224", "text": "Can you pull order 64920 from the warehouse? I really don't need the air fryer anymore.", "expected": "cancel_order", "kind": ""}
+{"id": "m0910", "text": "please void my recent purchase", "expected": "cancel_order", "kind": ""}
+{"id": "m0508", "text": "I received the folding camping table (order 83412) this morning. It's way wobblier than I expected and I wouldn't trust putting a camp stove on it. No replacement needed, please send me instructions to return it for a refund.", "expected": "return_item", "kind": ""}
+{"id": "m0203", "text": "hey i got the flannel shirt (order 94312) today and it's way too boxy on me. i'm not interested in trying a smaller size because the sleeves would be too short, so please just send me a return label.", "expected": "return_item", "kind": ""}
+{"id": "m0804", "text": "hey is it too late to cancel my running shoes? i literally just ordered them ten mins ago", "expected": "cancel_order", "kind": ""}
+{"id": "m0052", "text": "Good evening, the leather gloves I received today are much too loose around my palms.", "expected": "exchange_item", "kind": ""}
+{"id": "m0633", "text": "hey i found the same winter jacket cheaper down the street, can u cancel my order pls", "expected": "cancel_order", "kind": ""}
+{"id": "m0904", "text": "can i return the dog raincoat from order 48192? my dog refuses to walk in it and i just want a refund", "expected": "return_item", "kind": ""}
+{"id": "m0547", "text": "I need to cancel the cordless drill I bought twenty minutes ago, order 53819.", "expected": "cancel_order", "kind": ""}
+{"id": "m0455", "text": "Good afternoon, I'd like to speak with a member of your customer service team directly. I have several documents and photos I need to discuss with a human agent rather than an automated system.", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0664", "text": "I want to speak with a manager.", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0723", "text": "I'd like to swap the small dog bed I received today for the large size please.", "expected": "exchange_item", "kind": ""}
+{"id": "m0368", "text": "hello, sorry to make trouble. I buy one air fryer order 57291 this morning, then my wife tell me she already buy exact same air fryer from shop near her office. Please cancel my order before it leave your store.", "expected": "cancel_order", "kind": ""}
+{"id": "m0471", "text": "hey i got the beige patio cushions and want to switch them out for navy blue instead", "expected": "exchange_item", "kind": ""}
+{"id": "m0416", "text": "I ordered a flannel shirt last Friday and I'm just wondering when it'll get here.", "expected": "track_order", "kind": ""}
+{"id": "m0001", "text": "The glass lid on the slow cooker I received today has a huge chip right out of the rim.", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0076", "text": "I just tried on the wool sweater and it's ridiculously short, barely reaches my waistband.", "expected": "exchange_item", "kind": ""}
+{"id": "m0844", "text": "exchange these jeans, cancel my coat", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0526", "text": "Hello, I'm waiting on an oak nightstand I ordered on the 2nd (order 38910). Your website says large furniture takes 5 to 7 business days, and today is business day 10. Has the delivery company even picked it up yet?", "expected": "track_order", "kind": ""}
+{"id": "m0770", "text": "order 55102 still processing?", "expected": "track_order", "kind": ""}
+{"id": "m0801", "text": "Good afternoon, my mother ordered a floral teapot under #77540 and asked me to check on it for her. She hasn't received any delivery updates since she placed the order on Monday. Could you tell us when it should arrive?", "expected": "track_order", "kind": ""}
+{"id": "m0797", "text": "check on my earrings pls", "expected": "track_order", "kind": ""}
+{"id": "m0343", "text": "Does the cordless vacuum cleaner come with a two-year warranty or just one year?", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0410", "text": "stop my shipment right now!", "expected": "cancel_order", "kind": ""}
+{"id": "m0313", "text": "I need to call customer care.", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0601", "text": "hey so i'm thinking about buying the waterproof winter parka for a trip to Iceland next month, can you tell me what temperature rating it's tested down to and whether the hood is detachable?", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0539", "text": "hey can u check order 92415 for me? i ordered a set of watercolor paints and some sketchbooks, it says 'departed facility' four days ago and nothing since. is it lost or just taking the scenic route?", "expected": "track_order", "kind": ""}
+{"id": "m0894", "text": "Are your candles safe around cats?", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0226", "text": "Good afternoon, I'm an older customer and not quite sure how your online returns portal works. I received a pair of orthopedic slippers under order 14720 today, and they are simply too heavy for my feet. Could you tell me how to post them back?", "expected": "return_item", "kind": ""}
+{"id": "m0552", "text": "Just checking on order 91034, it seems to be bouncing between two warehouses.", "expected": "track_order", "kind": ""}
+{"id": "m0564", "text": "Could you please tell me when the wooden dining chairs will be delivered to my flat?", "expected": "track_order", "kind": ""}
+{"id": "m0735", "text": "track 5501 and swap 5490 to medium", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0212", "text": "Could you please remove order 63109 from your shipping queue? I don't want the suitcase anymore.", "expected": "cancel_order", "kind": ""}
+{"id": "m0117", "text": "these loafers pinch my toes", "expected": "exchange_item", "kind": ""}
+{"id": "m0102", "text": "hey pls cancel the flannel shirt i just ordered, i meant to pick a different pattern", "expected": "cancel_order", "kind": ""}
+{"id": "m0641", "text": "please abort order 91022", "expected": "cancel_order", "kind": ""}
+{"id": "m0714", "text": "Good evening, I received the porcelain flower vase (order 52719) today. We ordered the tall 12-inch version, and it's way too imposing for our narrow mantelpiece—could we exchange it for the shorter 8-inch version instead?", "expected": "exchange_item", "kind": ""}
+{"id": "m0449", "text": "Can I cancel my coat order?", "expected": "cancel_order", "kind": ""}
+{"id": "m0323", "text": "I received the running shorts (order 19720) yesterday in a large, and the waistband is so loose they practically slide right off my hips when I jog in place.", "expected": "exchange_item", "kind": ""}
+{"id": "m0704", "text": "Good evening, I'm an older customer and I think I accidentally ordered the same hardcover biography twice because the checkout button froze and I clicked it again. Please cancel the duplicate order #44192 before it gets mailed out.", "expected": "cancel_order", "kind": ""}
+{"id": "m0808", "text": "Can I swap order 16829? It's the wool area rug I received on Tuesday. We ordered the 5x7 size and once we unrolled it under the sofa, we realized it's way too small for the room and we really need the 8x10 size instead.", "expected": "exchange_item", "kind": ""}
+{"id": "m0561", "text": "hi there! i plugged in the brand new air fryer I got in order 90512 and it made a loud popping noise, smelled like burnt plastic, and tripped the breaker in my kitchen! That is seriously dangerous.", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0258", "text": "cancel order 19283 asap", "expected": "cancel_order", "kind": ""}
+{"id": "m0930", "text": "still no parcel here", "expected": "track_order", "kind": ""}
+{"id": "m0174", "text": "hi i received the brass mirror (order 38201) today and when we opened the crate, there was a huge crack across the bottom right corner of the glass. please send us a replacement mirror.", "expected": "exchange_item", "kind": ""}
+{"id": "m0470", "text": "when will my sneakers arrive", "expected": "track_order", "kind": ""}
+{"id": "m0166", "text": "I received the linen blazer (order 65102) on Tuesday. I ordered a petite medium, and the shoulders are way too tight—I can't even raise my arms to reach a shelf without feeling like I'll rip the seam.", "expected": "exchange_item", "kind": ""}
+{"id": "m0057", "text": "Could you please cancel my order #39104 for the oak bookshelf? It hasn't been dispatched yet.", "expected": "cancel_order", "kind": ""}
+{"id": "m0273", "text": "Excuse me, the courier drove right past my street earlier, is my heater still arriving today?", "expected": "track_order", "kind": ""}
+{"id": "m0358", "text": "hello, can you tell me when my oak nightstand (order 74208) will arrive? also I want to send back the reading lamp I received yesterday under order 73011 for a refund, no swap needed.", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0736", "text": "Has my backpack shipped yet?", "expected": "track_order", "kind": ""}
+{"id": "m0598", "text": "cancel the blue dress pls", "expected": "cancel_order", "kind": ""}
+{"id": "m0018", "text": "Has the lamp been dispatched?", "expected": "track_order", "kind": ""}
+{"id": "m0879", "text": "Could you help me swap order 16492? The wool beanie arrived today in mustard yellow and it looks awful with my complexion—could I send it back for the charcoal grey one instead?", "expected": "exchange_item", "kind": ""}
+{"id": "m0951", "text": "I'm returning the noise-cancelling headphones from order 49182. They arrived on Thursday and when I tried them on, the headband squeezed my head way too tightly. I don't want a replacement pair, just let me know how to mail them back.", "expected": "return_item", "kind": ""}
+{"id": "m0905", "text": "I need to return the flannel shirt I got today, and also update the shipping address on my account.", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0231", "text": "dont dispatch the camping tent", "expected": "cancel_order", "kind": ""}
+{"id": "m0741", "text": "Cancel the dining chairs immediately.", "expected": "cancel_order", "kind": ""}
+{"id": "m0774", "text": "please stop the board game order 90312, my friend already brought a copy over", "expected": "cancel_order", "kind": ""}
+{"id": "m0778", "text": "stop my order of candles", "expected": "cancel_order", "kind": ""}
+{"id": "m0543", "text": "ugh the weighted blanket makes me way too hot, i dont want a lighter one just refund me when i return it", "expected": "return_item", "kind": ""}
+{"id": "m0038", "text": "can i get size 7 instead", "expected": "exchange_item", "kind": ""}
+{"id": "m0605", "text": "how do i get a return code", "expected": "return_item", "kind": ""}
+{"id": "m0468", "text": "returning my watch, want money back", "expected": "return_item", "kind": ""}
+{"id": "m0211", "text": "exchange order 48210 for medium pls", "expected": "exchange_item", "kind": ""}
+{"id": "m0082", "text": "Any chance my order 28491 is arriving today? I didn't get a morning text from the driver.", "expected": "track_order", "kind": ""}
+{"id": "m0316", "text": "My parcel with the espresso tamper and milk pitcher was supposed to be delivered to my office by 5pm. The building reception is closing in twenty minutes and it still isn't here. Can you see how far away the courier is?", "expected": "track_order", "kind": ""}
+{"id": "m0863", "text": "my blazer is tight across shoulders", "expected": "exchange_item", "kind": ""}
+{"id": "m0315", "text": "take off my order from shipping", "expected": "cancel_order", "kind": ""}
+{"id": "m0218", "text": "my parcel was marked out for delivery at 8am and still nothing, whats the hold up", "expected": "track_order", "kind": ""}
+{"id": "m0078", "text": "Hi, I'm tired of automated menus—could you please connect me with an actual human agent?", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0962", "text": "this vest fits super weird, too big", "expected": "exchange_item", "kind": ""}
+{"id": "m0428", "text": "I want to mail back the electric toothbrush from order 29104. Haven't broken the seal, just want a refund.", "expected": "return_item", "kind": ""}
+{"id": "m0749", "text": "My parcel with the board game expansion pack left the warehouse five days ago and hasn't had a single scan since. Order #69420. Is it stuck in a sorting center somewhere or what?", "expected": "track_order", "kind": ""}
+{"id": "m0029", "text": "delivery date for the building block set?", "expected": "track_order", "kind": ""}
+{"id": "m0253", "text": "hi i got the blackout blinds (order 81402) today in 36-inch width, and after holding them up to my window frame I realized I need the 42-inch width instead. Can I swap them?", "expected": "exchange_item", "kind": ""}
+{"id": "m0405", "text": "hey just wondering about my rain jacket order 58201. i saw the weather is pretty bad up north where your warehouse is, is my parcel caught up in the storm delays or is it already down here?", "expected": "track_order", "kind": ""}
+{"id": "m0157", "text": "gloves are way too loose", "expected": "exchange_item", "kind": ""}
+{"id": "m0657", "text": "Returning the winter gloves I got.", "expected": "return_item", "kind": ""}
+{"id": "m0404", "text": "can i return the blue dress", "expected": "return_item", "kind": ""}
+{"id": "m0585", "text": "Hello! Excuse me, I receive order 64710 yesterday, two pair of flannel pajama for my kids. The size 6 is way too tiny for my six-year-old son, the pants look like shorts on him!", "expected": "exchange_item", "kind": ""}
+{"id": "m0184", "text": "pull the plug on my order", "expected": "cancel_order", "kind": ""}
+{"id": "m0090", "text": "hi there, i ordered a pair of linen trousers and a sun hat last Wednesday. I know I got a separate refund last week for some shoes, ignore that—I'm just trying to find out when these new clothes are arriving.", "expected": "track_order", "kind": ""}
+{"id": "m0999", "text": "Why on earth has my parcel been sitting at the regional depot since last Thursday? It's only thirty minutes away from my house! Order #71294, it's a weighted blanket. Please tell me why it hasn't been put on a delivery van yet.", "expected": "track_order", "kind": ""}
+{"id": "m0788", "text": "the boots are too big", "expected": "exchange_item", "kind": ""}
+{"id": "m0228", "text": "need to return these bath towels", "expected": "return_item", "kind": ""}
+{"id": "m0292", "text": "I received order 77819 today. I want to swap the beige patio cushions for the navy blue ones instead, and I also want to cancel order 78102 for the patio umbrella that I placed ten minutes ago.", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0982", "text": "Could you cancel my pending coffee maker order and also check why my toaster hasn't arrived yet?", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0851", "text": "Just checking if the garden hose I bought on Friday has actually left your warehouse yet.", "expected": "track_order", "kind": ""}
+{"id": "m0931", "text": "parcel stuck since Tuesday", "expected": "track_order", "kind": ""}
+{"id": "m0950", "text": "I bought a heated throw blanket last Thursday because my radiator broke, and I was really counting on it arriving yesterday like the checkout page promised. Still nothing today. Can you tell me where it is?", "expected": "track_order", "kind": ""}
+{"id": "m0286", "text": "Just wanted to check on my order for the linen duvet cover. I know I asked earlier about returning a pillowcase from a different order, forget that for now, right now I only want to know when this duvet cover is going to arrive.", "expected": "track_order", "kind": ""}
+{"id": "m0885", "text": "Good evening, I received my order of four patio cushions (#21904) on Wednesday. We ordered the striped pattern, and after putting them on the chairs we realized the solid navy would look much cleaner. Could we exchange them for the solid navy?", "expected": "exchange_item", "kind": ""}
+{"id": "m0254", "text": "Hi, can you tell me when order 48291 arrives, and also cancel order 48305 before it ships?", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0975", "text": "parcel says delayed, why?", "expected": "track_order", "kind": ""}
+{"id": "m0101", "text": "I'd like to return the bamboo laundry hamper from order 15829. It's still flat-packed in the original box.", "expected": "return_item", "kind": ""}
+{"id": "m0498", "text": "Good afternoon, I received the oak bookshelf (order 73501) yesterday. We haven't even opened the flat-pack box because we measured the alcove again and realized it's an inch too wide. How do we arrange to return it for a refund?", "expected": "return_item", "kind": ""}
+{"id": "m0582", "text": "I received the baby stroller (order 51620) yesterday and one of the front swivel wheels won't lock into the bracket at all. We need this for next week, so please send a replacement right away.", "expected": "exchange_item", "kind": ""}
+{"id": "m0618", "text": "Will the electric toothbrush arrive before Monday? I'm packing for a business trip.", "expected": "track_order", "kind": ""}
+{"id": "m0140", "text": "Is the bookshelf arriving tomorrow?", "expected": "track_order", "kind": ""}
+{"id": "m0318", "text": "I received the bike helmet today and even loosened all the way it squeezes my temples.", "expected": "exchange_item", "kind": ""}
+{"id": "m0698", "text": "Good morning, I ordered a velvet evening gown under #24719 last night. I just got an email that the charity gala is actually smart casual, so a floor-length gown would be way too much. Please cancel my order before it leaves.", "expected": "cancel_order", "kind": ""}
+{"id": "m0445", "text": "why is my order taking forever", "expected": "track_order", "kind": ""}
+{"id": "m0541", "text": "is my package in town yet", "expected": "track_order", "kind": ""}
+{"id": "m0424", "text": "delivery time for 81920?", "expected": "track_order", "kind": ""}
+{"id": "m0108", "text": "hey where is my toolbox its been almost two weeks since i paid for it", "expected": "track_order", "kind": ""}
+{"id": "m0779", "text": "where is my birthday gift", "expected": "track_order", "kind": ""}
+{"id": "m0308", "text": "Hi there, I'm trying to plan my week because I live in an apartment building with no concierge and packages get stolen if I'm not home. Could you tell me which day my new microwave under order 74012 is expected to arrive?", "expected": "track_order", "kind": ""}
+{"id": "m0881", "text": "hello i want to cancel my parrot cage order 14729, we are not getting the bird anymore", "expected": "cancel_order", "kind": ""}
+{"id": "m0324", "text": "hey i got the flannel shirt (order 94312) today and the chest pockets were sewn on totally crooked! i love the fabric though, so can you please send me a replacement shirt?", "expected": "exchange_item", "kind": ""}
+{"id": "m0813", "text": "My espresso machine arrived leaking water out of the bottom, I'd like a working replacement sent out.", "expected": "exchange_item", "kind": ""}
+{"id": "m0642", "text": "I want to return the noise-cancelling headphones I received last Friday. They just aren't for me.", "expected": "return_item", "kind": ""}
+{"id": "m0351", "text": "cancel order 92811 thank you", "expected": "cancel_order", "kind": ""}
+{"id": "m0977", "text": "When will the navy rug restock?", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0549", "text": "Can you give me a return label for the patio cushions? They arrived yesterday and don't match our chairs.", "expected": "return_item", "kind": ""}
+{"id": "m0683", "text": "Please stop order 82710 for the blackout curtains, I measured my windows wrong.", "expected": "cancel_order", "kind": ""}
+{"id": "m0986", "text": "why does it say label created for three whole days on my gaming mouse order", "expected": "track_order", "kind": ""}
+{"id": "m0310", "text": "when will the candle set arrive", "expected": "track_order", "kind": ""}
+{"id": "m0364", "text": "hi i want to stop my order 11928 for the stainless steel pots before it ships out", "expected": "cancel_order", "kind": ""}
+{"id": "m0341", "text": "I received the linen duvet cover today in order 16829 and want to exchange it for the sage green colour. Also, could you tell me what thread count your cotton pillowcases are before I order some?", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0517", "text": "Good morning. I received the ceramic tea set (order 71904) yesterday as a gift for my sister, only to discover she's stopped drinking tea! The box is completely untouched and still sealed. Could you please tell me how to return it for a full refund?", "expected": "return_item", "kind": ""}
+{"id": "m0848", "text": "human pls", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0771", "text": "Do you have a physical shop nearby?", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0414", "text": "Could you tell me when my headphones will arrive, and also whether the navy jacket is coming back in stock?", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0820", "text": "Could you please cancel my order #28104 for the silver pendant necklace? It hasn't been shipped yet. I'm trying to cut back on impulse buys this month and I definitely don't need another piece of jewelry sitting in my drawer.", "expected": "cancel_order", "kind": ""}
+{"id": "m0041", "text": "hi i entered the wrong gift message and honestly just want to cancel order 93012 altogether", "expected": "cancel_order", "kind": ""}
+{"id": "m0042", "text": "Hi, I bought a pair of winter snow boots (order 69201) that were delivered on Monday. I ordered a size 7, and my toes are pressed hard against the end even when I'm wearing super thin socks.", "expected": "exchange_item", "kind": ""}
+{"id": "m0625", "text": "hi i want to send back these size 10 loafers and get a 9.5 instead pls", "expected": "exchange_item", "kind": ""}
+{"id": "m0738", "text": "sneakers are half a size small", "expected": "exchange_item", "kind": ""}
+{"id": "m0849", "text": "shipping update for 66201", "expected": "track_order", "kind": ""}
+{"id": "m0153", "text": "Good afternoon, I'm trying to update the saved home address and phone number on my customer profile because I just moved, and every time I click save it just refreshes the page back to my old details.", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0887", "text": "my order 52019 says delivered to local hub 3 days ago why isnt it at my door", "expected": "track_order", "kind": ""}
+{"id": "m0968", "text": "These hiking socks arrived today and the heels sit halfway up my calves, way too big.", "expected": "exchange_item", "kind": ""}
+{"id": "m0693", "text": "I need to know the exact status of order 66820. It contains a velvet dress I'm supposed to wear to a gala on Friday night. If it's delayed I need to know right away so I can figure out what to do. Where is it right now?", "expected": "track_order", "kind": ""}
+{"id": "m0671", "text": "swap order 73912 for small", "expected": "exchange_item", "kind": ""}
+{"id": "m0025", "text": "swap the earrings for silver ones", "expected": "exchange_item", "kind": ""}
+{"id": "m0295", "text": "hello, i got the stainless steel frying pan from order 74208 yesterday. when i opened it, the handle was completely bent sideways from shipping. i still really want this pan, could you please send me a replacement?", "expected": "exchange_item", "kind": ""}
+{"id": "m0769", "text": "need to mail back my toaster", "expected": "return_item", "kind": ""}
+{"id": "m0756", "text": "Do you have a live agent available right now who can look into a messy delivery problem?", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0493", "text": "i am really disappointed with the velvet armchair that arrived this morning (order 33812). the fabric feels cheap and the colour is way duller than the pictures on your site. I do not want a different chair, I want to arrange a pickup to return it.", "expected": "return_item", "kind": ""}
+{"id": "m0091", "text": "hey u guys said 3 to 5 business days for the yoga mat and its been 9 days now", "expected": "track_order", "kind": ""}
+{"id": "m0379", "text": "can i send back the mirror", "expected": "return_item", "kind": ""}
+{"id": "m0663", "text": "Hello, I received the porcelain soup tureen (order 80312) today and it is far too large to fit in my china cabinet. I don't want to exchange it for anything else, I'd just like to return it for a refund.", "expected": "return_item", "kind": ""}
+{"id": "m0204", "text": "i hate this hat, returning it", "expected": "return_item", "kind": ""}
+{"id": "m0623", "text": "Hi, I ordered a green wool blanket last Monday and haven't heard anything about delivery yet.", "expected": "track_order", "kind": ""}
+{"id": "m0270", "text": "how do i return this purse", "expected": "return_item", "kind": ""}
+{"id": "m0964", "text": "sending back the teapot for refund", "expected": "return_item", "kind": ""}
+{"id": "m0516", "text": "The link in my confirmation email just shows a blank screen, where is my air fryer?", "expected": "track_order", "kind": ""}
+{"id": "m0700", "text": "Hello, I ordered a replacement glass carafe for my coffee maker (order 38012) an hour ago, and then the whole heating element on the machine just died anyway. No point getting a new carafe now, so please cancel the order!", "expected": "cancel_order", "kind": ""}
+{"id": "m0673", "text": "hey can you cancel my order of watercolor paints? order 69104, hasn't shipped yet", "expected": "cancel_order", "kind": ""}
+{"id": "m0190", "text": "cancel my blender and check promo code", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0727", "text": "call me please, urgent", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0329", "text": "Please abort order 59201 for the glass food storage containers. I accidentally selected the plastic-lid ones instead of the bamboo-lid ones, and rather than dealing with a swap later I'd just like to cancel this order while it's still processing.", "expected": "cancel_order", "kind": ""}
+{"id": "m0955", "text": "hi there just wanted to see if the baby monitor has been dispatched yet thx", "expected": "track_order", "kind": ""}
+{"id": "m0744", "text": "hey can u give me a return code for order 54018? i received the reading lamp today and the light is a harsh cool white instead of warm yellow, and the bulb is built in so i can't even change it. returning it.", "expected": "return_item", "kind": ""}
+{"id": "m0014", "text": "I don't want to track anything or return anything right now, I just need to talk to an actual person from your company because I'm super confused by the email I got from your billing department.", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0934", "text": "Please halt order 32910 for the suede loafers, I don't want them shipped out.", "expected": "cancel_order", "kind": ""}
+{"id": "m0678", "text": "do not dispatch order 49201", "expected": "cancel_order", "kind": ""}
+{"id": "m0522", "text": "Hello, I received the porcelain soup tureen (order 80312) today, and the ladle that came inside the box was broken into three pieces. Could you please send a replacement ladle?", "expected": "exchange_item", "kind": ""}
+{"id": "m0766", "text": "hi can u abort order 67291? it hasnt shipped yet and i dont need the bike helmet", "expected": "cancel_order", "kind": ""}
+{"id": "m0116", "text": "i ordered a replacement charger cable tuesday and still no sign of it in the mailbox", "expected": "track_order", "kind": ""}
+{"id": "m0255", "text": "i received the portable wireless speaker today and the bass sounds super muddy compared to my old one. no need to send a replacement, it's just not the sound profile i like. please send me a return label for order 67412.", "expected": "return_item", "kind": ""}
+{"id": "m0989", "text": "I received my order of dumbbells yesterday and decided to join a gym instead, so I'm returning them.", "expected": "return_item", "kind": ""}
+{"id": "m0274", "text": "sending back order 19284 today", "expected": "return_item", "kind": ""}
+{"id": "m0426", "text": "hi i'm returning the running shoes for a refund, and can u check if my yoga mat shipped yet?", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0706", "text": "hey guys i ordered a couple of graphic tees and a hoodie for my nephew's birthday which is this Saturday, i got an email saying they shipped Monday but the link just gives me an error 404, can u check where the parcel is?", "expected": "track_order", "kind": ""}
+{"id": "m0606", "text": "Good morning. My ceramic tea set from order 33812 arrived today, and unfortunately the teapot spout was completely snapped off inside the bubble wrap. I still really love the set, so could you please send out a replacement teapot?", "expected": "exchange_item", "kind": ""}
+{"id": "m0206", "text": "Please process a return for order 76104. The leather belt arrived yesterday and the colour is more reddish-brown than dark chocolate, so it doesn't match my shoes. No replacement needed, just a refund.", "expected": "return_item", "kind": ""}
+{"id": "m0446", "text": "put me through to a supervisor", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0506", "text": "Shirt sleeves are way too short.", "expected": "exchange_item", "kind": ""}
+{"id": "m0542", "text": "Could you cancel my order for the folding camping table? We cancelled our trip this weekend.", "expected": "cancel_order", "kind": ""}
+{"id": "m0073", "text": "I just unpacked order 77819 for the oak bookshelf and half the bag of screws and wooden dowels is completely missing, plus the instruction booklet isn't even in the box.", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0765", "text": "I've already chatted with your automated system twice this week about my missing sofa cushions and nothing has been resolved. Please don't try to troubleshoot this with me—just put me straight through to a human agent.", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0119", "text": "yo i got my snowboard jacket today (order 88219) and it's sick, except I definitely need an XL instead of a L so I can fit a hoodie underneath it. how do i send this one back and get the XL?", "expected": "exchange_item", "kind": ""}
+{"id": "m0940", "text": "hey is my drone still coming today or did the courier give up", "expected": "track_order", "kind": ""}
+{"id": "m0302", "text": "I received the folding bike today and realized it won't fit in my car trunk, so I'm returning it.", "expected": "return_item", "kind": ""}
+{"id": "m0719", "text": "hello, sorry to disturb, i ordered one set of bedsheets and four pillowcase on Monday. The page say 'dispatched' on Tuesday morning, today is Saturday and still nothing in my mailbox. Can you check why it is so slow?", "expected": "track_order", "kind": ""}
+{"id": "m0643", "text": "can i post these sunglasses back", "expected": "return_item", "kind": ""}
+{"id": "m0709", "text": "hey can i trade my striped pillowcases from order 66201 for the solid white ones?", "expected": "exchange_item", "kind": ""}
+{"id": "m0214", "text": "shoes are way too big", "expected": "exchange_item", "kind": ""}
+{"id": "m0826", "text": "The toaster doesn't turn on at all.", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0384", "text": "My parcel with the board games is already three days overdue, what's happening with it?", "expected": "track_order", "kind": ""}
+{"id": "m0650", "text": "I ordered a replacement glass carafe for my coffee maker five days ago. Without it I can't make coffee in the morning so I'm kind of desperate here! Could you tell me when it's going to show up?", "expected": "track_order", "kind": ""}
+{"id": "m0194", "text": "Can I get the brown wallet?", "expected": "exchange_item", "kind": ""}
+{"id": "m0947", "text": "Hello, I'm writing about order 53910 for the set of glass food containers. They arrived today in great condition, I just realized after seeing them in person that I don't have enough cupboard space for them. Could you send me return instructions so I can get a refund?", "expected": "return_item", "kind": ""}
+{"id": "m0472", "text": "dont send the blender pls", "expected": "cancel_order", "kind": ""}
+{"id": "m0360", "text": "Could you stop shipment on my order of wool yarn? I found some in my closet.", "expected": "cancel_order", "kind": ""}
+{"id": "m0027", "text": "Stop the kettle from shipping!", "expected": "cancel_order", "kind": ""}
+{"id": "m0520", "text": "how to return these sneakers", "expected": "return_item", "kind": ""}
+{"id": "m0011", "text": "Good afternoon, I received the porcelain dinnerware set this morning and would like to return it unopened.", "expected": "return_item", "kind": ""}
+{"id": "m0684", "text": "please send return postage for 33912", "expected": "return_item", "kind": ""}
+{"id": "m0130", "text": "Can I get a QR code to drop off the leather boots from order 81920 at the post office?", "expected": "return_item", "kind": ""}
+{"id": "m0866", "text": "Do you offer a student discount?", "expected": "talk_to_human", "kind": "no_fit"}
+{"id": "m0080", "text": "This is the second time this month a parcel from your store has been delayed. Order 51729 with my running shorts was guaranteed for Thursday delivery. It's now Saturday afternoon and still nothing. What is the reason for the hold-up?", "expected": "track_order", "kind": ""}
+{"id": "m0005", "text": "Good evening, I received the toy train set (order 34912) today, only to find out my grandson is completely over trains and only cares about dinosaurs now! It's still sealed in the box—how do I send it back?", "expected": "return_item", "kind": ""}
+{"id": "m0589", "text": "Good afternoon, the cardigan I received under order 31094 is far too tight in the sleeves.", "expected": "exchange_item", "kind": ""}
+{"id": "m0352", "text": "why is shipment 99210 held up", "expected": "track_order", "kind": ""}
+{"id": "m0985", "text": "cancel the desk lamp immediately", "expected": "cancel_order", "kind": ""}
+{"id": "m0268", "text": "status check on my teapot", "expected": "track_order", "kind": ""}
+{"id": "m0337", "text": "Could you check when my order #34819 (the porcelain vase and two candle holders) will arrive? I'm working from home Thursday and Friday so I'm hoping it lands on one of those days.", "expected": "track_order", "kind": ""}
+{"id": "m0004", "text": "yo can u cancel order 90714? i bought a set of dumbbells and a kettlebell and just remembered i live on the fourth floor with no lift and i am NOT carrying those up the stairs. stop it before it ships pls", "expected": "cancel_order", "kind": ""}
+{"id": "m0773", "text": "Good morning, I want to return the bath towels from order 45019 for a refund, and I also noticed my invoice has the wrong billing name on it—could you send me a corrected receipt for my business records?", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0637", "text": "My husband surprised me with a new blender today so I don't need the one I ordered.", "expected": "cancel_order", "kind": ""}
+{"id": "m0362", "text": "I'm not getting anywhere here, could you just hand me over to a real support person?", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0507", "text": "Could you please look up order 90817? I bought a folding camping table and two lanterns. It's been six days and I still haven't received a single email saying it has left your facility. When is it going to ship?", "expected": "track_order", "kind": ""}
+{"id": "m0149", "text": "please dont mail out the baby crib, my sister offered us her spare one for free", "expected": "cancel_order", "kind": ""}
+{"id": "m0319", "text": "hey these jeans are way too long on me, dont bother exchanging them i just want to send them back", "expected": "return_item", "kind": ""}
+{"id": "m0387", "text": "Hi, I bought a velvet evening dress (order 39501) for a wedding next month and it arrived this morning. I ordered a size 10 based on the chart, and it's way too loose around the bust and waist—it literally gaps open at the back.", "expected": "exchange_item", "kind": ""}
+{"id": "m0481", "text": "please dont send the wooden train set, the birthday party got called off", "expected": "cancel_order", "kind": ""}
+{"id": "m0291", "text": "Please send a replacement for order 76104. The leather belt arrived yesterday with a broken prong on the buckle, so it's completely unusable.", "expected": "exchange_item", "kind": ""}
+{"id": "m0120", "text": "Please stop shipment on order 73910, and could you tell me why I was charged twice on my card?", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0478", "text": "hey my order 82731 was supposed to come yesterday any idea whats holding it up", "expected": "track_order", "kind": ""}
+{"id": "m0746", "text": "swap my sweater and cancel the gloves", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0837", "text": "want to send back my backpack", "expected": "return_item", "kind": ""}
+{"id": "m0168", "text": "I received the folding camping table (order 83412) this morning, and one of the aluminum legs is missing the locking pin so it collapses as soon as you touch it. Please send a replacement table!", "expected": "exchange_item", "kind": ""}
+{"id": "m0137", "text": "Please send me return instructions for order 67901. The linen duvet cover arrived yesterday and it wrinkles just by looking at it—I don't have the patience to iron bedding! No exchange, just want to return it.", "expected": "return_item", "kind": ""}
+{"id": "m0289", "text": "Good morning, I would like to return the garden sprinkler I got yesterday. It's still unopened in the box.", "expected": "return_item", "kind": ""}
+{"id": "m0890", "text": "hello sorry my kid play with my phone and buy a toy drone, please cancel order 88921", "expected": "cancel_order", "kind": ""}
+{"id": "m0381", "text": "Connect me to an agent please.", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0287", "text": "this hat is huge on me", "expected": "exchange_item", "kind": ""}
+{"id": "m0170", "text": "hi, i'm honestly just having a terrible day and don't have the energy to fight with a chatbot. could you please just connect me with a friendly human representative who can help me out?", "expected": "talk_to_human", "kind": "asks_person"}
+{"id": "m0925", "text": "I'd like to mail back the curtains I received today, and also ask if you have a student discount.", "expected": "talk_to_human", "kind": "two_requests"}
+{"id": "m0006", "text": "Could I send back the red ceramic teapot and get the cream-coloured one instead?", "expected": "exchange_item", "kind": ""}
