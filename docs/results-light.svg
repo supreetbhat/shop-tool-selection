@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 512" width="800" height="512" role="img" aria-label="Share of correct answers by model and message type" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="800" height="512" fill="#ffffff"/><text x="20" y="32" font-size="18" font-weight="600" fill="#191919">Correct answers on 995 new messages</text>
+<rect x="20" y="51" width="12" height="12" rx="3" fill="#257de0"/><text x="38" y="62" font-size="13" fill="#191919">Fine-tuned model</text>
+<rect x="175" y="51" width="12" height="12" rx="3" fill="#f47230"/><text x="193" y="62" font-size="13" fill="#191919">Simple classifier</text>
+<rect x="330" y="51" width="12" height="12" rx="3" fill="#00b894"/><text x="348" y="62" font-size="13" fill="#191919">Original model</text>
+<line x1="190.0" y1="84" x2="190.0" y2="466" stroke="#e3e3e3" stroke-width="1"/><text x="190.0" y="484" font-size="12" fill="#666666" text-anchor="middle">0%</text>
+<line x1="325.0" y1="84" x2="325.0" y2="466" stroke="#e3e3e3" stroke-width="1"/><text x="325.0" y="484" font-size="12" fill="#666666" text-anchor="middle">25%</text>
+<line x1="460.0" y1="84" x2="460.0" y2="466" stroke="#e3e3e3" stroke-width="1"/><text x="460.0" y="484" font-size="12" fill="#666666" text-anchor="middle">50%</text>
+<line x1="595.0" y1="84" x2="595.0" y2="466" stroke="#e3e3e3" stroke-width="1"/><text x="595.0" y="484" font-size="12" fill="#666666" text-anchor="middle">75%</text>
+<line x1="730.0" y1="84" x2="730.0" y2="466" stroke="#e3e3e3" stroke-width="1"/><text x="730.0" y="484" font-size="12" fill="#666666" text-anchor="middle">100%</text>
+<text x="176" y="114" font-size="14" font-weight="600" fill="#191919" text-anchor="end">All messages</text><text x="176" y="131" font-size="12" fill="#666666" text-anchor="end">995 messages</text>
+<path d="M190 92h507.8a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-507.8z" fill="#257de0"/>
+<text x="707.8" y="104.5" font-size="12" fill="#191919">94.8%</text>
+<path d="M190 110h484.4a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-484.4z" fill="#f47230"/>
+<text x="684.4" y="122.5" font-size="12" fill="#191919">90.5%</text>
+<path d="M190 128h139.8a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-139.8z" fill="#00b894"/>
+<text x="339.8" y="140.5" font-size="12" fill="#191919">26.6%</text>
+<text x="176" y="192" font-size="14" font-weight="400" fill="#191919" text-anchor="end">Order actions</text><text x="176" y="209" font-size="12" fill="#666666" text-anchor="end">799 messages</text>
+<path d="M190 170h509.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-509.0z" fill="#257de0"/>
+<text x="709.0" y="182.5" font-size="12" fill="#191919">95.0%</text>
+<path d="M190 188h504.2a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-504.2z" fill="#f47230"/>
+<text x="704.2" y="200.5" font-size="12" fill="#191919">94.1%</text>
+<path d="M190 206h171.7a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-171.7z" fill="#00b894"/>
+<text x="371.7" y="218.5" font-size="12" fill="#191919">32.5%</text>
+<text x="176" y="270" font-size="14" font-weight="400" fill="#191919" text-anchor="end">Asks for a person</text><text x="176" y="287" font-size="12" fill="#666666" text-anchor="end">77 messages</text>
+<path d="M190 248h529.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-529.0z" fill="#257de0"/>
+<text x="729.0" y="260.5" font-size="12" fill="#191919">98.7%</text>
+<path d="M190 266h529.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-529.0z" fill="#f47230"/>
+<text x="729.0" y="278.5" font-size="12" fill="#191919">98.7%</text>
+<path d="M190 284h24.1a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-24.1z" fill="#00b894"/>
+<text x="224.1" y="296.5" font-size="12" fill="#191919">5.2%</text>
+<text x="176" y="348" font-size="14" font-weight="400" fill="#191919" text-anchor="end">Two requests at once</text><text x="176" y="365" font-size="12" fill="#666666" text-anchor="end">59 messages</text>
+<path d="M190 326h526.8a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-526.8z" fill="#257de0"/>
+<text x="726.8" y="338.5" font-size="12" fill="#191919">98.3%</text>
+<path d="M190 344h261.4a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-261.4z" fill="#f47230"/>
+<text x="461.4" y="356.5" font-size="12" fill="#191919">49.2%</text>
+<text x="196.0" y="374.5" font-size="12" fill="#191919">0.0%</text>
+<text x="176" y="426" font-size="14" font-weight="400" fill="#191919" text-anchor="end">No other action fits</text><text x="176" y="443" font-size="12" fill="#666666" text-anchor="end">60 messages</text>
+<path d="M190 404h446.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-446.0z" fill="#257de0"/>
+<text x="646.0" y="416.5" font-size="12" fill="#191919">83.3%</text>
+<path d="M190 422h383.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-383.0z" fill="#f47230"/>
+<text x="583.0" y="434.5" font-size="12" fill="#191919">71.7%</text>
+<path d="M190 440h5.0a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-5.0z" fill="#00b894"/>
+<text x="205.0" y="452.5" font-size="12" fill="#191919">1.7%</text>
+</svg>
