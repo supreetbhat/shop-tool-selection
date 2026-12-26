@@ -1,33 +1,11 @@
 # Shop tool selection
 
-Can a tiny language model read a shop customer's message and pick the right action? I fine-tuned **FunctionGemma 270M** to do it, then compared it with the original model and with a simple text classifier.
-
-> "wheres my parcel its been a week" → `track_order`
+I fine-tuned a tiny language model (**FunctionGemma 270M**) to read a shop customer's message and pick the right action. On 995 synthetic test messages it went from **26.6% to 94.8%** correct. A simple text classifier reached 90.5%.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/results-dark.svg">
   <img alt="Bar chart of correct answers for the fine-tuned model, the simple classifier and the original model" src="docs/results-light.svg">
 </picture>
-
-## Results
-
-All three models answered the same 995 messages, which were not used in training.
-
-| Model | Correct | 95% range | No valid action |
-|---|---|---|---|
-| Original FunctionGemma 270M | 26.6% | 24.0% to 29.5% | 537 |
-| **Fine-tuned FunctionGemma 270M** | **94.8%** | 93.2% to 96.0% | 0 |
-| Simple classifier (TF-IDF + logistic regression) | 90.5% | 88.5% to 92.1% | 0 |
-
-- **Fine-tuning added 68 points.** Much of that is learning to answer in the right format: the original model gave no single valid action in 537 of its 995 answers.
-- **The simple classifier came close.** The fine-tuned model leads by 4.3 points (95% range 2.3 to 6.4).
-- **The clearest difference is messages with two requests at once:** 58 of 59 right, against 29 of 59 for the classifier. Without them, the gap is 1.5 points and could be chance.
-
-## When is fine-tuning worth it?
-
-Build the simple classifier first and look at what it gets wrong. It trained in 0.4 seconds, against 25 minutes for the fine-tuned model. Fine-tuning paid off here for messages with two requests at once. For the four order actions, both did about equally well.
-
-I looked at the message types after seeing the scores, so a new test would have to confirm this pattern.
 
 ## The five actions
 
@@ -41,6 +19,31 @@ I looked at the message types after seeing the scores, so a new test would have 
 
 The model only chooses the action. Nothing is carried out.
 
+## Before and after
+
+Real answers from the test:
+
+| Customer message | Original model | Fine-tuned model |
+|---|---|---|
+| "package status pls #29481" | "I apologize, but I cannot assist..." | `track_order` |
+| "want to return my salad spinner, arrived yesterday" | `exchange_item` | `return_item` |
+| "real agent pls" | "I am sorry, but I cannot assist..." | `talk_to_human` |
+
+## Results
+
+All three models answered the same 995 messages, which were not used in training.
+
+| Model | Correct | 95% range | No valid action |
+|---|---|---|---|
+| Original FunctionGemma 270M | 26.6% | 24.0% to 29.5% | 537 |
+| **Fine-tuned FunctionGemma 270M** | **94.8%** | 93.2% to 96.0% | 0 |
+| Simple classifier (TF-IDF + logistic regression) | 90.5% | 88.5% to 92.1% | 0 |
+
+- **Fine-tuning added 68 points.** The original model gave no valid action in 537 answers: 323 had no action at all, 213 named several and 1 named an action that does not exist. Counting its first action whenever it gave one would only raise it to 33.8%.
+- **The simple classifier came close.** The fine-tuned model leads by 4.3 points (95% range 2.3 to 6.4).
+- **The clearest difference is messages with two requests at once:** 58 of 59 right, against 29 of 59 for the classifier. Without them, the gap is 1.5 points and could be chance.
+- **The fine-tuned model still gets 52 wrong.** 25 of those went to a person when an action would have fitted. The weakest group is requests no other action covers: 50 of 60 right.
+
 ## How it works
 
 1. **Data:** 1,000 synthetic messages, split into 798 for training and 200 for choosing the settings. Two near-copies were removed.
@@ -48,13 +51,28 @@ The model only chooses the action. Nothing is carried out.
 3. **Test:** a separate set of 1,000 synthetic messages. Five were left out because they nearly copied the first set.
 4. **Scoring:** an answer counts only if it names exactly one valid action. The original and the fine-tuned model get identical prompts.
 
-## Limits
+## Conclusion: classifier or fine-tuned model?
 
-- The training and test messages are synthetic data. Real customers may write differently.
-- I did not record which generator produced each set, so both may come from the same one. That would make the scores too high.
-- The labels were not all checked by a person, and a few are debatable.
-- Every action has the same share of the test. In a real shop the mix will differ, and so will the scores.
-- I did not test a better prompt for the original model, larger models or less training data.
+**Start with the simple classifier. Fine-tune only if it fails on messages that matter to you.**
+
+| What I compared | Simple classifier | Fine-tuned model |
+|---|---|---|
+| All messages | 90.5% | **94.8%** |
+| The four order actions | 94.1% | 95.0% |
+| Two requests in one message | 29 of 59 | **58 of 59** |
+| Training time | **0.4 seconds** | 25 minutes |
+
+**Choose the classifier when:**
+- each message asks for one clear thing. On the four order actions it was about as good as the fine-tuned model.
+- you want to retrain often, because it takes less than a second.
+
+**Choose the fine-tuned model when:**
+- one message can hold several requests. In 30 of 59 such messages the classifier picked an order action and missed that a person was needed.
+- those mistakes cost more than the longer training and the larger model.
+
+**Do not use the original model as it is.** With the same prompt it was right only 26.6% of the time.
+
+I compared the message types after seeing the scores, so a new test should confirm this pattern.
 
 ## Run it
 
@@ -79,15 +97,6 @@ uv run python -m shop_tools.predict original --set test
 uv run python -m shop_tools.predict tuned --model models/tuned --set test
 uv run python -m shop_tools.classifier --set test
 uv run python -m shop_tools.report
-```
-
-## Project layout
-
-```text
-src/shop_tools/   actions, data, training, prediction, scoring and report
-tests/            automated tests
-data/             training, practice and test messages
-results/          every saved model answer
 ```
 
 The fine-tuned model is not included. FunctionGemma is covered by the [Gemma terms](https://gemma.ai/resources/terms/).
