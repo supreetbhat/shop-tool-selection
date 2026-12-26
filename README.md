@@ -2,6 +2,8 @@
 
 I fine-tuned a tiny language model (**FunctionGemma 270M**) to read a shop customer's message and pick the right action. On 995 synthetic test messages it went from **26.6% to 94.8%** correct. A simple text classifier reached 90.5%.
 
+**Try the model:** [SupreetBhat/functiongemma-270m-shop-tools](https://huggingface.co/SupreetBhat/functiongemma-270m-shop-tools) on Hugging Face
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/results-dark.svg">
   <img alt="Bar chart of correct answers for the fine-tuned model, the simple classifier and the original model" src="docs/results-light.svg">
